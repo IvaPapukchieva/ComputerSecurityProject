@@ -1,0 +1,30 @@
+{
+  "group": "g7",
+  "peer_server": {
+    "server_with_asyncssh": "worked",
+    "operations": {
+      "realpath": {
+        "status": "worked",
+        "result": "/"
+      },
+      "list": {
+        "status": "failed",
+        "error": "SFTPPermissionDenied: Permission denied"
+      },
+      "stat": {
+        "status": "failed",
+        "error": "SFTPPermissionDenied: Permission denied"
+      }
+    }
+  },
+  "standard_server_control": {
+    "standard_server_control": "worked",
+    "root": "/",
+    "listing": [
+      ".gitkeep",
+      "admin",
+      "projects",
+      "public"
+    ]
+  }
+}

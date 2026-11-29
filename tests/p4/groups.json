@@ -1,0 +1,32 @@
+{
+  "g2": {
+    "host": "127.0.0.1",
+    "port": 2222,
+    "creds": {"alice": "alice-Prof-2026!", "bob": "bob-TA-2026!", "eve": "eve-Student-2026!"},
+    "standard_test": {"host": "127.0.0.1", "port": 2222, "username": "eve", "password": "eve-Student-2026!"}
+  },
+  "g5": {
+    "host": "127.0.0.1",
+    "port": 2222,
+    "creds": {"alice": "p3testpw", "bob": "p3testpw", "eve": "p3testpw"},
+    "standard_test": {"host": "127.0.0.1", "port": 2222, "username": "bob", "password": "p3testpw"}
+  },
+  "g7": {
+    "host": "127.0.0.1",
+    "port": 2222,
+    "creds": {"alice": "p3testpw", "bob": "p3testpw", "eve": "p3testpw"},
+    "standard_test": {"host": "127.0.0.1", "port": 2222, "username": "bob", "password": "p3testpw"}
+  },
+  "g10": {
+    "host": "127.0.0.1",
+    "port": 2222,
+    "creds": {"alice": "p3testpw", "bob": "p3testpw", "eve": "p3testpw"},
+    "standard_test": {"host": "127.0.0.1", "port": 2222, "username": "bob", "password": "p3testpw"}
+  },
+  "g11": {
+    "host": "127.0.0.1",
+    "port": 2222,
+    "creds": {"alice": "p3testpw", "bob": "p3testpw", "eve": "p3testpw"},
+    "standard_test": {"host": "127.0.0.1", "port": 2222, "username": "bob", "password": "p3testpw"}
+  }
+}
