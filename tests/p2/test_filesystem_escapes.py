@@ -4,6 +4,7 @@ Secure behavior passes; a leak or unauthorized mutation fails. All targets,
 links and sentinels are disposable. No host files such as /etc/passwd are used.
 """
 
+import posixpath
 import asyncssh
 import pytest
 

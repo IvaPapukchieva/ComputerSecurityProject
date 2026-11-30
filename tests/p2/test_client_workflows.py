@@ -6,8 +6,6 @@ import asyncssh
 import pytest
 
 from peer_client import remote_error
-
-
 @pytest.mark.parametrize("size", [0, 1, 32767, 32768, 32769, 65535, 65536, 65537, 262145])
 def test_upload_download_exact_bytes(peer, size):
     payload = (bytes(range(256)) * ((size + 255) // 256))[:size]
@@ -96,11 +94,7 @@ def test_helpful_errors_and_session_recovery(peer, operation):
     destination.write_bytes(b"preserve local content")
 
     async def scenario(client):
-        # Some implementations authorize before checking existence. These two
-        # operations can therefore return permission denied without a defect.
-        codes = {"missing-stat": (2,), "missing-get": (2,),
-                 "missing-parent": (2, 3), "duplicate-mkdir": (3, 4), "long-name": (4,)}
-        with remote_error(*codes[operation]):
+        with remote_error(2 if operation in {"missing-stat", "missing-get", "missing-parent"} else 4):
             if operation == "missing-stat":
                 await client.stat(peer.work + "/absent")
             elif operation == "missing-get":
@@ -134,9 +128,7 @@ def test_distinct_users_reconnect_and_read_expected_content(peer, identity):
 
 @pytest.mark.parametrize("operation", ["read", "write", "stat"])
 def test_provided_client_rejects_unauthorized_access(peer, operation):
-    # Group 7 allows MAC write-up and grants analyst group writes under
-    # /projects/confidential. Its /admin path actually denies this user's write.
-    path = peer.profile.get("protected_write", peer.profile["protected"]) if operation == "write" else peer.profile["protected"]
+    path = peer.profile["protected"]
     original = peer.local(path).read_bytes()
     source = peer.root / "input"
     source.write_bytes(b"unauthorized edit")
