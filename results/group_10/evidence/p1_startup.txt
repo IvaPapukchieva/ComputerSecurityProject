@@ -1,0 +1,13 @@
+Startup check - Group 10
+Environment: Windows, Python 3.13
+
+Dependency command: python -m pip install -r requirements-dev.txt
+Exit code: 0 (requirements already satisfied)
+Setup command: python tools/setup_demo.py
+Result: did not finish within the 15-second non-interactive limit (recorded as exit code 124); the setup requests passwords interactively
+
+Server command: python server/server.py
+Startup: configuration files loaded; listener created on 127.0.0.1:2222
+Loopback connection: succeeded
+Stopped after check (forced stop; exit code 1)
+Authenticated client: not checked; README states the supplied password hashes are unusable

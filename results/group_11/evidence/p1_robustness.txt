@@ -1,0 +1,16 @@
+Robustness check - Group 11
+Environment: Windows, Python 3.13
+Target was copied to a temporary directory.
+
+README setup command exit code: 1
+Setup result: Demo setup failed: [Errno 5] cannot pin directory (user-profile path redacted)
+Temporary host-key generation exit code: 0
+Server command: python server/server.py
+Loopback listener: available
+Probe command: python tests/p1/robustness_check.py --host 127.0.0.1 --port 2222
+Probe exit code: 0
+Round 1: malformed session closed=True; response bytes=0; verbose-path/error markers=False; service recovered=True
+Round 2: malformed session closed=True; response bytes=0; verbose-path/error markers=False; service recovered=True
+Round 3: malformed session closed=True; response bytes=0; verbose-path/error markers=False; service recovered=True
+PASS: bounded malformed-input checks completed and the service remained reachable.
+Server stopped after the check.

@@ -1,0 +1,15 @@
+Startup check - Group 11
+Environment: Windows, Python 3.13
+
+Dependency command: python -m pip install -r requirements-dev.txt
+Exit code: 0 (requirements already satisfied)
+Setup command: python -m server.setup_demo
+Exit code: 1
+Setup output: Demo setup failed: [Errno 5] cannot pin directory (user-profile path redacted)
+
+Server command: python server/server.py
+Exit code: 1
+Startup output: server reports the host key is missing
+Loopback connection: not available; no listener started
+Authenticated client: not checked
+
