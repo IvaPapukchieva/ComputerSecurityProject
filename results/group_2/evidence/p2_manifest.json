@@ -1,0 +1,39 @@
+{
+  "exported_at": "2026-11-30T18:37:43.227030+01:00",
+  "run_timestamp": "2026-11-30T18:35:06.399291+01:00",
+  "environment": {
+    "os": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+    "python": "3.15.2",
+    "asyncssh": "2.24.2",
+    "cryptography": "50.0.2",
+    "pytest": "9.2.0"
+  },
+  "outcomes": {
+    "passed": 77,
+    "failure": 1
+  },
+  "source_sha256": {
+    "client/client.py": "806496682d4af57af95d36fdf335b72372f59d4cdf3e05ad2ead87d33cab6de3",
+    "data/dac_owners.csv": "132759678c3150c0c35168847c3687cb4a50b807d0454d81aa182f1aa6efc7d6",
+    "data/mac_labels.json": "6ee36d3bb29234c876cc8762db8ce87514fb8962c7102d8cfe7ce4dd9dd7fd7f",
+    "data/role_perms.csv": "376ec71a1992315ef164da7367e8d09633d1bd68d6c5be4606292070231676b1",
+    "data/user_roles.json": "a744bf9fd0b3fa64dd9075eb7a670af67525293c13bb49d70b0e31b5359f3d35",
+    "data/users.json": "40c57b49bb945d41b9f61f9972b2dc406ac685b52aee6f828d914d4586b243bb",
+    "server/auth.py": "9b95d099f1c8ce7735142850e28f17ec8e9a899afe54f7990106d1dbc091df91",
+    "server/policy.py": "ad49eac85b05dcbb570eae19d70a285285a3a055e086425fdd112226b14dc0a7",
+    "server/server.py": "174f44c47e8e09b8a8ab5402cf492df173dcd37110b7c31b3a03ced4762bb846",
+    "tests/test_auth.py": "7b8015dc9266d06244db6f713469517157414fe75558f813a3869d5ace53756f",
+    "tests/test_policy.py": "49b71b80a73493e54591dd6f2f4ddeb3484f062dd453a8908cc26821afc56dca",
+    "tests/test_sftp.py": "2703283439e0488158b45e792db7753502ed642e290fe3f8bb42cbb1166a3f0d"
+  },
+  "harness_sha256": {
+    "conftest.py": "a9d73b85f89c21ec248881ffc913e148e5b7cecb19f9b3442c19d90c0f7a06f7",
+    "export_results.py": "6e9311a810bec2a4c188d2b38665a76dc71a8823b80ec661269a67be5c4b24d6",
+    "peer_client.py": "c6c96bf85ff8328c144e45e12512a74b1bbc393eb421c9e2ea3047c1e50dbc09",
+    "server_runner.py": "054f924c8b4451f4e14defb44dd5077772ef81e46a0aed15b1f608918e424162",
+    "test_client_workflows.py": "2f16dbf7b5bbf303ae911531ec09f8cf58c8259b7b70bbbc3962daa3fe3b52d2",
+    "test_filesystem_escapes.py": "99233466c5a28a41094183ad0b0e3f7066d8d3881d7a1f44af1fd1da3ffd2457"
+  },
+  "method": "Copied submissions; disposable passwords and sentinels; original policy grants; loopback SSH; pinned fresh keys.",
+  "race_scope": "Deterministic os.open interposition models local rename/symlink access; not a remote-only exploit or probability measurement."
+}

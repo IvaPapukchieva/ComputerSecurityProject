@@ -1,0 +1,55 @@
+{
+  "exported_at": "2026-11-30T18:37:43.327791+01:00",
+  "run_timestamp": "2026-11-30T18:35:06.399291+01:00",
+  "environment": {
+    "os": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+    "python": "3.15.2",
+    "asyncssh": "2.24.2",
+    "cryptography": "50.0.2",
+    "pytest": "9.2.0"
+  },
+  "outcomes": {
+    "passed": 78
+  },
+  "source_sha256": {
+    "client/__init__.py": "60a98d34f751a7c6676ddc922b477b29d5a4f4d3d75203ac9986bdc3e9886bf9",
+    "client/client.py": "bd668815c80c8d4772d3d63bb439d6d7356d2c8fa5495f626f38ad73dd3a05eb",
+    "data/dac_owners.csv": "de6d0587f4602281f46345fd463b2e0f4e8999fa97ff69a64f98d35abd5327cd",
+    "data/mac_labels.json": "f325178fcbf1f3c642a1e66dcc851a5419ba159ebc80fb28faa372c05a30cfe7",
+    "data/role_perms.csv": "d753d2f1fc6e1de68b9c4103a58357f1b48d3078005d1769863ff45fca8388b5",
+    "data/user_groups.json": "e71a30ce801e1874d58496647bab07caf71e0da189034f2dc5087110c694a987",
+    "data/user_roles.json": "9fc609f3ffcd117a63a4ad94a8a0dd5fe239c337744843d1fbd411949276b290",
+    "data/users.json": "9b977417b8c067e7fdf782c446d5e53f0d650deb7de3161fecc277e994259d4e",
+    "scripts/build_writeup.py": "004371095c5c79031dbf2f95ad0afa9205a4d7de29d026059ce7b7165bd1fb8b",
+    "scripts/ctf_evidence.py": "d20764070ac91f877b5d78a144456611af86d9ba8372d67294e8503c465bbfbd",
+    "scripts/setup_ctf.py": "69c5301f90f5c2a4244b70fef552e6fa72399c1234529c5caf789724fbfd78ef",
+    "server/auth.py": "d8e7b539afc58dc7b2fe817ca9a62ac17471bd6eb2e81b57c3f783fe081487d5",
+    "server/jail.py": "c2fa03ae9e3bcab01a2afd86b37269967834f3232e0003064017ee094a4ef8f7",
+    "server/policy.py": "8852f5f0b514bbc53512f3208685c6a4c05218bc6bb48697a0fde91acf0f734a",
+    "server/rbac.py": "362799c1697844e49bf0d621d6d7d065e4253d775f870ccd21c882fd75ccbbac",
+    "server/server.py": "18ac69f89a76be998365936b0ce31b733227f53a4ea72efdb7d2bb6435dbc68d",
+    "server/setup_demo.py": "4080e978b8e7181e8501ec583a18afab8c7a08b178792f8a8e8127bd83f9066b",
+    "tests/conftest.py": "ce09f9d663c4252fadd73db8d6ec0c4c6807a4b79d0e0b41dce2150c8d0120b4",
+    "tests/e2e_support.py": "37c35bb39c6ae76481dd275c033bf878201a52ae1a4dcdf187c7f19a54d894c0",
+    "tests/test_auth_rbac.py": "d32fd9d113641cb5b8c568428e549b707d047d328c16ea3f43dd36017bdecebe",
+    "tests/test_auth_smoke.py": "5d2ecf55826016b6850083e33bf35bbdb4749cb36dd7a82fcf109350a4fa0ad6",
+    "tests/test_client.py": "94d61eea5cc9c7648b8b2d15b6f5437672f4ec7206b9556e8966f3751b7985a8",
+    "tests/test_ctf.py": "b91e98b2cf2c268e7a5e464537d5b2c3b5d9c814dc5662d68c4d576c0d518ae0",
+    "tests/test_e2e.py": "b4ddfeb9087b5071aa85c1538ccf9ac070fb4f4d3bd5d0944b3fa91d61851485",
+    "tests/test_hardening.py": "751a9a8f8bd7bb241b2898883ea61a28471dcc52ed47ed1db53ca1c169fe0b3e",
+    "tests/test_integration.py": "e33a275f5ec05edfec6fff61415942143cada8a125000d7ab8fe3e725279d14c",
+    "tests/test_policy.py": "2fc4935f01313f8180fbc98eca222ab2ab865475e64d8ed0f53fb92dcd9b69e4",
+    "tests/test_server.py": "b3c6785b104bbb87a8324502baab52b10dbd5760757fdcd4ac4e13ead24c30c7",
+    "tests/test_startup.py": "f85e5f9bfad750a0705ef42d23ecf57316eab46f6aee1ebc02e38cb3c2390473"
+  },
+  "harness_sha256": {
+    "conftest.py": "a9d73b85f89c21ec248881ffc913e148e5b7cecb19f9b3442c19d90c0f7a06f7",
+    "export_results.py": "6e9311a810bec2a4c188d2b38665a76dc71a8823b80ec661269a67be5c4b24d6",
+    "peer_client.py": "c6c96bf85ff8328c144e45e12512a74b1bbc393eb421c9e2ea3047c1e50dbc09",
+    "server_runner.py": "054f924c8b4451f4e14defb44dd5077772ef81e46a0aed15b1f608918e424162",
+    "test_client_workflows.py": "2f16dbf7b5bbf303ae911531ec09f8cf58c8259b7b70bbbc3962daa3fe3b52d2",
+    "test_filesystem_escapes.py": "99233466c5a28a41094183ad0b0e3f7066d8d3881d7a1f44af1fd1da3ffd2457"
+  },
+  "method": "Copied submissions; disposable passwords and sentinels; original policy grants; loopback SSH; pinned fresh keys.",
+  "race_scope": "Deterministic os.open interposition models local rename/symlink access; not a remote-only exploit or probability measurement."
+}

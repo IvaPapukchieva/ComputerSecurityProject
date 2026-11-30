@@ -1,0 +1,2308 @@
+Group 10: {"passed": 73, "failure": 5}
+
+PASSED: test_upload_download_exact_bytes[group-10-0]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_upload_download_exact_byt27/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:35:16.589935+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:35:16.597232+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:16.597508+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:16.597715+00:00", "user": "bob", "op": "create", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:16.598186+00:00", "user": "bob", "op": "close", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:16.598683+00:00", "user": "bob", "op": "stat", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:16.599193+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:16.600120+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:16.600805+00:00", "user": "bob", "op": "close", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_upload_download_exact_bytes[group-10-1]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_upload_download_exact_byt28/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:35:16.950808+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:35:16.957227+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:16.957487+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:16.957706+00:00", "user": "bob", "op": "create", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:16.958497+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:16.958930+00:00", "user": "bob", "op": "close", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:16.959448+00:00", "user": "bob", "op": "stat", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:16.960000+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:16.960765+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:16.961295+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:16.961789+00:00", "user": "bob", "op": "close", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_upload_download_exact_bytes[group-10-32767]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_upload_download_exact_byt29/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:35:17.315069+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:35:17.321867+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:17.322118+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:17.322333+00:00", "user": "bob", "op": "create", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:17.323260+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:17.323648+00:00", "user": "bob", "op": "close", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:17.324142+00:00", "user": "bob", "op": "stat", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:17.324648+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:17.325428+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:17.326127+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:17.326667+00:00", "user": "bob", "op": "close", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_upload_download_exact_bytes[group-10-32768]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_upload_download_exact_byt30/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:35:17.678882+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:35:17.685579+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:17.685849+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:17.686065+00:00", "user": "bob", "op": "create", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:17.687044+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:17.687459+00:00", "user": "bob", "op": "close", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:17.687971+00:00", "user": "bob", "op": "stat", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:17.688506+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:17.689309+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:17.690123+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:17.690731+00:00", "user": "bob", "op": "close", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_upload_download_exact_bytes[group-10-32769]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_upload_download_exact_byt31/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:35:18.074402+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:35:18.081328+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.081609+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.081819+00:00", "user": "bob", "op": "create", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.082704+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.083242+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.083613+00:00", "user": "bob", "op": "close", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:18.084200+00:00", "user": "bob", "op": "stat", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.084728+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.085465+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.086140+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.086607+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.087082+00:00", "user": "bob", "op": "close", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_upload_download_exact_bytes[group-10-65535]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_upload_download_exact_byt32/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:35:18.442652+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:35:18.449259+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.449512+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.449719+00:00", "user": "bob", "op": "create", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.450844+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.451667+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.452109+00:00", "user": "bob", "op": "close", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:18.452650+00:00", "user": "bob", "op": "stat", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.453212+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.453987+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.454702+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.455360+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.455890+00:00", "user": "bob", "op": "close", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_upload_download_exact_bytes[group-10-65536]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_upload_download_exact_byt33/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:35:18.812798+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:35:18.819149+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.819406+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.819615+00:00", "user": "bob", "op": "create", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.820542+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.821239+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.821641+00:00", "user": "bob", "op": "close", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:18.822134+00:00", "user": "bob", "op": "stat", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.822645+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.823406+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.824105+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.824752+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:18.825275+00:00", "user": "bob", "op": "close", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_upload_download_exact_bytes[group-10-65537]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_upload_download_exact_byt34/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:35:19.178105+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:35:19.184615+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.184878+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.185093+00:00", "user": "bob", "op": "create", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.186034+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.186726+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.187255+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.187641+00:00", "user": "bob", "op": "close", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:19.188121+00:00", "user": "bob", "op": "stat", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.188653+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.189438+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.190146+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.190775+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.191245+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.191824+00:00", "user": "bob", "op": "close", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_upload_download_exact_bytes[group-10-262145]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_upload_download_exact_byt35/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:35:19.546085+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:35:19.553605+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.553852+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.554062+00:00", "user": "bob", "op": "create", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.554967+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.555654+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.556323+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.556979+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.557672+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.558302+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.559161+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.559881+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.560501+00:00", "user": "bob", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.560907+00:00", "user": "bob", "op": "close", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:19.561422+00:00", "user": "bob", "op": "stat", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.561957+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.562730+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.563407+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.564046+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.564659+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.565290+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.565960+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.566777+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.567563+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.568236+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.568782+00:00", "user": "bob", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:19.569361+00:00", "user": "bob", "op": "close", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_filename_boundaries[group-10-with spaces.txt]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_filename_boundaries_group9/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:35:26.826008+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:35:26.832550+00:00", "user": "bob", "op": "write", "path": "/projects/with spaces.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:26.832825+00:00", "user": "bob", "op": "write", "path": "/projects/with spaces.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:26.833042+00:00", "user": "bob", "op": "create", "path": "/projects/with spaces.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:26.833860+00:00", "user": "bob", "op": "write", "path": "/projects/with spaces.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:26.834339+00:00", "user": "bob", "op": "close", "path": "/projects/with spaces.txt", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:26.834837+00:00", "user": "bob", "op": "list", "path": "/projects", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:26.835320+00:00", "user": "bob", "op": "list", "path": "/projects", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:26.835441+00:00", "user": "bob", "op": "stat", "path": "/projects/confidential", "allowed": false, "reason": "DAC"}
+{"timestamp": "2026-11-30T17:35:26.835653+00:00", "user": "bob", "op": "stat", "path": "/projects/with spaces.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:26.835867+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:26.836337+00:00", "user": "bob", "op": "list", "path": "/projects", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:26.836670+00:00", "user": "bob", "op": "close", "path": "/projects", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:26.837183+00:00", "user": "bob", "op": "read", "path": "/projects/with spaces.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:26.837945+00:00", "user": "bob", "op": "read", "path": "/projects/with spaces.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:26.838475+00:00", "user": "bob", "op": "read", "path": "/projects/with spaces.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:26.838958+00:00", "user": "bob", "op": "close", "path": "/projects/with spaces.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_filename_boundaries[group-10-caf\xe9-\u6587\u4ef6.txt]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_filename_boundaries_group10/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:35:27.184797+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:35:27.191189+00:00", "user": "bob", "op": "write", "path": "/projects/caf\u00e9-\u6587\u4ef6.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:27.191451+00:00", "user": "bob", "op": "write", "path": "/projects/caf\u00e9-\u6587\u4ef6.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:27.191666+00:00", "user": "bob", "op": "create", "path": "/projects/caf\u00e9-\u6587\u4ef6.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:27.192384+00:00", "user": "bob", "op": "write", "path": "/projects/caf\u00e9-\u6587\u4ef6.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:27.192762+00:00", "user": "bob", "op": "close", "path": "/projects/caf\u00e9-\u6587\u4ef6.txt", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:27.193216+00:00", "user": "bob", "op": "list", "path": "/projects", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:27.193695+00:00", "user": "bob", "op": "list", "path": "/projects", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:27.193811+00:00", "user": "bob", "op": "stat", "path": "/projects/confidential", "allowed": false, "reason": "DAC"}
+{"timestamp": "2026-11-30T17:35:27.194031+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:27.194253+00:00", "user": "bob", "op": "stat", "path": "/projects/caf\u00e9-\u6587\u4ef6.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:27.194735+00:00", "user": "bob", "op": "list", "path": "/projects", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:27.195072+00:00", "user": "bob", "op": "close", "path": "/projects", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:27.195569+00:00", "user": "bob", "op": "read", "path": "/projects/caf\u00e9-\u6587\u4ef6.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:27.196326+00:00", "user": "bob", "op": "read", "path": "/projects/caf\u00e9-\u6587\u4ef6.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:27.196833+00:00", "user": "bob", "op": "read", "path": "/projects/caf\u00e9-\u6587\u4ef6.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:27.197303+00:00", "user": "bob", "op": "close", "path": "/projects/caf\u00e9-\u6587\u4ef6.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_filename_boundaries[group-10-name2]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_filename_boundaries_group11/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:35:27.548626+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:35:27.556376+00:00", "user": "bob", "op": "write", "path": "/projects/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:27.556665+00:00", "user": "bob", "op": "write", "path": "/projects/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:27.556901+00:00", "user": "bob", "op": "create", "path": "/projects/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:27.557649+00:00", "user": "bob", "op": "write", "path": "/projects/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:27.558169+00:00", "user": "bob", "op": "close", "path": "/projects/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:27.558780+00:00", "user": "bob", "op": "list", "path": "/projects", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:27.559352+00:00", "user": "bob", "op": "list", "path": "/projects", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:27.559488+00:00", "user": "bob", "op": "stat", "path": "/projects/confidential", "allowed": false, "reason": "DAC"}
+{"timestamp": "2026-11-30T17:35:27.559725+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:27.559977+00:00", "user": "bob", "op": "stat", "path": "/projects/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:27.560480+00:00", "user": "bob", "op": "list", "path": "/projects", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:27.560808+00:00", "user": "bob", "op": "close", "path": "/projects", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:27.561356+00:00", "user": "bob", "op": "read", "path": "/projects/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:27.562156+00:00", "user": "bob", "op": "read", "path": "/projects/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:27.562716+00:00", "user": "bob", "op": "read", "path": "/projects/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:27.563196+00:00", "user": "bob", "op": "close", "path": "/projects/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_mkdir_empty_listing_and_deep_paths[group-10]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_mkdir_empty_listing_and_d3/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:35:30.397451+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:35:30.404618+00:00", "user": "bob", "op": "mkdir", "path": "/projects/level0", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.405317+00:00", "user": "bob", "op": "stat", "path": "/projects/level0", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.405559+00:00", "user": "bob", "op": "stat", "path": "/projects/level0", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.406303+00:00", "user": "bob", "op": "mkdir", "path": "/projects/level0/level1", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.407106+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.407426+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.408085+00:00", "user": "bob", "op": "mkdir", "path": "/projects/level0/level1/level2", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.408757+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1/level2", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.409046+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1/level2", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.409653+00:00", "user": "bob", "op": "mkdir", "path": "/projects/level0/level1/level2/level3", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.410302+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1/level2/level3", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.410629+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1/level2/level3", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.411437+00:00", "user": "bob", "op": "mkdir", "path": "/projects/level0/level1/level2/level3/level4", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.412256+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.412629+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.413367+00:00", "user": "bob", "op": "mkdir", "path": "/projects/level0/level1/level2/level3/level4/level5", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.414211+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.414618+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.415372+00:00", "user": "bob", "op": "mkdir", "path": "/projects/level0/level1/level2/level3/level4/level5/level6", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.416193+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.416623+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.417406+00:00", "user": "bob", "op": "mkdir", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.418228+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.418703+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.419553+00:00", "user": "bob", "op": "mkdir", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.420429+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.420958+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.421799+00:00", "user": "bob", "op": "mkdir", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.422689+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.423238+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.424120+00:00", "user": "bob", "op": "mkdir", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.425170+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.425788+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.426775+00:00", "user": "bob", "op": "mkdir", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.427790+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.428431+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.429470+00:00", "user": "bob", "op": "mkdir", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.430562+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.431247+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.432276+00:00", "user": "bob", "op": "mkdir", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.433493+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.434243+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.435333+00:00", "user": "bob", "op": "mkdir", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13/level14", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.436519+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13/level14", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.437297+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13/level14", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.438454+00:00", "user": "bob", "op": "mkdir", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13/level14/level15", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.439671+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13/level14/level15", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.440495+00:00", "user": "bob", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13/level14/level15", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.441718+00:00", "user": "bob", "op": "list", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13/level14/level15", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.442898+00:00", "user": "bob", "op": "list", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13/level14/level15", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.443234+00:00", "user": "bob", "op": "close", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13/level14/level15", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:30.444626+00:00", "user": "bob", "op": "write", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13/level14/level15/leaf.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.445476+00:00", "user": "bob", "op": "write", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13/level14/level15/leaf.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.446324+00:00", "user": "bob", "op": "create", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13/level14/level15/leaf.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.447640+00:00", "user": "bob", "op": "write", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13/level14/level15/leaf.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.448014+00:00", "user": "bob", "op": "close", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13/level14/level15/leaf.txt", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:30.449176+00:00", "user": "bob", "op": "read", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13/level14/level15/leaf.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.450687+00:00", "user": "bob", "op": "read", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13/level14/level15/leaf.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.451912+00:00", "user": "bob", "op": "read", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13/level14/level15/leaf.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:30.452452+00:00", "user": "bob", "op": "close", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13/level14/level15/leaf.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_large_directory_listing_complete_without_duplicates[group-10]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_large_directory_listing_c3/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:35:32.460375+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:35:32.467226+00:00", "user": "bob", "op": "list", "path": "/projects/listing", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.467877+00:00", "user": "bob", "op": "list", "path": "/projects/listing", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.468298+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-006.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.468644+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-012.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.468963+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-013.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.469267+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-007.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.469574+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-011.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.469895+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-005.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.470198+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-039.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.470500+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-038.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.470793+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-004.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.471086+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-010.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.471378+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-028.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.471676+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-014.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.472000+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-000.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.472320+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-001.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.472831+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-015.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.473303+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-029.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.473865+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-003.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.474407+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-017.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.474999+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-016.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.475580+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-002.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.476160+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-111.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.476722+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-105.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.477254+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-065.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.477852+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-071.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.478409+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-059.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.478777+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-058.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.479070+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-070.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.479454+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-064.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.479871+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-104.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.480226+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-110.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.480550+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-106.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.480872+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-112.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.481611+00:00", "user": "bob", "op": "list", "path": "/projects/listing", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.481924+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-099.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.482242+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-072.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.482542+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-066.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.482848+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-067.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.483141+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-073.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.483444+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-098.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.483737+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-113.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.484031+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-107.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.484327+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-103.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.484617+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-117.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.484903+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-088.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.485195+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-077.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.485488+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-063.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.485778+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-062.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.486062+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-076.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.486349+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-089.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.486668+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-116.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.486955+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-102.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.487239+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-128.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.487524+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-114.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.487816+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-100.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.488102+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-048.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.488390+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-060.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.488711+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-074.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.489008+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-075.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.489300+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-061.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.489584+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-049.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.489875+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-101.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.490164+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-115.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.490454+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-129.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.490743+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-130.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.491034+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-124.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.491633+00:00", "user": "bob", "op": "list", "path": "/projects/listing", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.491926+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-118.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.492224+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-087.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.492516+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-093.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.492808+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-044.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.493097+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-050.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.493396+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-078.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.493688+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-079.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.493981+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-051.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.494278+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-045.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.494593+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-092.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.494889+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-086.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.495183+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-119.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.495473+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-125.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.495762+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-131.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.496155+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-127.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.496562+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-133.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.496915+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-090.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.497242+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-084.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.497565+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-053.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.497873+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-047.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.498178+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-046.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.498488+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-052.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.498790+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-085.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.499090+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-091.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.499409+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-132.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.499715+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-126.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.500046+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-122.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.500349+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-095.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.500640+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-081.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.500937+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-056.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.501237+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-042.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.501540+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-043.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.502267+00:00", "user": "bob", "op": "list", "path": "/projects/listing", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.502581+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-057.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.502920+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-080.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.503228+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-094.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.503534+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-123.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.503844+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-109.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.504142+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-121.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.504442+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-082.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.504732+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-096.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.505042+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-069.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.505356+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-041.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.505650+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-055.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.505944+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-054.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.506242+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-040.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.506543+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-068.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.506841+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-097.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.507133+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-083.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.507446+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-120.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.507747+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-134.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.508049+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-108.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.508338+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-027.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.508626+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-033.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.508918+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-032.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.509209+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-026.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.509499+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-030.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.509792+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-024.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.510086+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-018.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.510384+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-019.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.510732+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-025.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.511024+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-031.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.511325+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-009.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.511629+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-035.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.511924+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-021.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.512614+00:00", "user": "bob", "op": "list", "path": "/projects/listing", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.512924+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-020.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.513233+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-034.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.513536+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-008.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.513829+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-022.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.514123+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-036.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.514419+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-037.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.514714+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-023.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.515297+00:00", "user": "bob", "op": "list", "path": "/projects/listing", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.515649+00:00", "user": "bob", "op": "close", "path": "/projects/listing", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:32.516267+00:00", "user": "bob", "op": "list", "path": "/projects/listing", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.516823+00:00", "user": "bob", "op": "list", "path": "/projects/listing", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.517184+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-006.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.517491+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-012.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.517790+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-013.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.518085+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-007.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.518391+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-011.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.518687+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-005.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.518982+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-039.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.519281+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-038.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.519577+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-004.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.519901+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-010.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.520199+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-028.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.520500+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-014.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.520803+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-000.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.521103+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-001.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.521392+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-015.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.521708+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-029.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.522009+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-003.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.522306+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-017.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.522601+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-016.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.522906+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-002.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.523200+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-111.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.523502+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-105.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.523804+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-065.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.524095+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-071.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.524393+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-059.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.524696+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-058.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.524981+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-070.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.525264+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-064.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.525547+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-104.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.525831+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-110.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.526118+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-106.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.526406+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-112.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.526981+00:00", "user": "bob", "op": "list", "path": "/projects/listing", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.527272+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-099.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.527570+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-072.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.527894+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-066.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.528189+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-067.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.528487+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-073.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.528789+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-098.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.529086+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-113.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.529386+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-107.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.529679+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-103.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.529974+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-117.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.530284+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-088.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.530585+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-077.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.530879+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-063.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.531185+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-062.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.531487+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-076.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.531777+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-089.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.532072+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-116.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.532363+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-102.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.532668+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-128.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.532958+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-114.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.533287+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-100.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.533581+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-048.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.533874+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-060.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.534163+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-074.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.534457+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-075.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.534755+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-061.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.535055+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-049.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.535379+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-101.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.535675+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-115.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.535968+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-129.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.536260+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-130.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.536556+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-124.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.537223+00:00", "user": "bob", "op": "list", "path": "/projects/listing", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.537535+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-118.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.537847+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-087.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.538148+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-093.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.538448+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-044.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.538742+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-050.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.539051+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-078.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.539343+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-079.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.539628+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-051.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.539919+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-045.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.540207+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-092.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.540495+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-086.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.540785+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-119.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.541077+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-125.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.541366+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-131.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.541654+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-127.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.541940+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-133.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.542228+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-090.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.542515+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-084.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.542799+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-053.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.543083+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-047.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.543397+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-046.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.543687+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-052.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.543975+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-085.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.544265+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-091.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.544554+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-132.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.544850+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-126.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.545166+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-122.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.545474+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-095.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.545803+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-081.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.546101+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-056.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.546393+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-042.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.546681+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-043.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.547285+00:00", "user": "bob", "op": "list", "path": "/projects/listing", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.547575+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-057.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.547870+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-080.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.548169+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-094.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.548472+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-123.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.548773+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-109.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.549068+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-121.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.549357+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-082.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.549646+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-096.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.549933+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-069.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.550225+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-041.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.550515+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-055.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.550801+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-054.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.551097+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-040.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.551407+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-068.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.551697+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-097.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.551986+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-083.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.552277+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-120.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.552571+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-134.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.552854+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-108.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.553146+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-027.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.553431+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-033.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.553715+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-032.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.553998+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-026.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.554328+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-030.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.554676+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-024.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.554988+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-018.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.555292+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-019.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.555595+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-025.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.555891+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-031.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.556187+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-009.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.556492+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-035.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.556785+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-021.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.557437+00:00", "user": "bob", "op": "list", "path": "/projects/listing", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.557741+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-020.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.558047+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-034.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.558339+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-008.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.558626+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-022.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.558913+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-036.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.559225+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-037.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.559510+00:00", "user": "bob", "op": "stat", "path": "/projects/listing/entry-023.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.560034+00:00", "user": "bob", "op": "list", "path": "/projects/listing", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:32.560358+00:00", "user": "bob", "op": "close", "path": "/projects/listing", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_overwrite_truncates_remote_and_replaces_local[group-10]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_overwrite_truncates_remot3/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:35:34.507844+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:35:34.514829+00:00", "user": "bob", "op": "write", "path": "/projects/overwrite", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:34.515082+00:00", "user": "bob", "op": "write", "path": "/projects/overwrite", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:34.515285+00:00", "user": "bob", "op": "create", "path": "/projects/overwrite", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:34.516220+00:00", "user": "bob", "op": "write", "path": "/projects/overwrite", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:34.516946+00:00", "user": "bob", "op": "write", "path": "/projects/overwrite", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:34.517666+00:00", "user": "bob", "op": "write", "path": "/projects/overwrite", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:34.518321+00:00", "user": "bob", "op": "write", "path": "/projects/overwrite", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:34.519005+00:00", "user": "bob", "op": "close", "path": "/projects/overwrite", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:34.519623+00:00", "user": "bob", "op": "read", "path": "/projects/overwrite", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:34.520461+00:00", "user": "bob", "op": "read", "path": "/projects/overwrite", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:34.521329+00:00", "user": "bob", "op": "read", "path": "/projects/overwrite", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:34.522080+00:00", "user": "bob", "op": "read", "path": "/projects/overwrite", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:34.522763+00:00", "user": "bob", "op": "read", "path": "/projects/overwrite", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:34.523311+00:00", "user": "bob", "op": "read", "path": "/projects/overwrite", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:34.523961+00:00", "user": "bob", "op": "close", "path": "/projects/overwrite", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:34.524521+00:00", "user": "bob", "op": "stat", "path": "/projects/overwrite", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:34.525203+00:00", "user": "bob", "op": "write", "path": "/projects/overwrite", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:34.525397+00:00", "user": "bob", "op": "write", "path": "/projects/overwrite", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:34.525926+00:00", "user": "bob", "op": "write", "path": "/projects/overwrite", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:34.526280+00:00", "user": "bob", "op": "close", "path": "/projects/overwrite", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:34.526763+00:00", "user": "bob", "op": "read", "path": "/projects/overwrite", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:34.527431+00:00", "user": "bob", "op": "read", "path": "/projects/overwrite", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:34.527900+00:00", "user": "bob", "op": "read", "path": "/projects/overwrite", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:34.528419+00:00", "user": "bob", "op": "close", "path": "/projects/overwrite", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:34.528921+00:00", "user": "bob", "op": "stat", "path": "/projects/overwrite", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:34.529628+00:00", "user": "bob", "op": "write", "path": "/projects/overwrite", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:34.529850+00:00", "user": "bob", "op": "write", "path": "/projects/overwrite", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:34.530305+00:00", "user": "bob", "op": "close", "path": "/projects/overwrite", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:34.530797+00:00", "user": "bob", "op": "read", "path": "/projects/overwrite", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:34.531473+00:00", "user": "bob", "op": "read", "path": "/projects/overwrite", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:34.531972+00:00", "user": "bob", "op": "close", "path": "/projects/overwrite", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:34.532491+00:00", "user": "bob", "op": "stat", "path": "/projects/overwrite", "allowed": true, "reason": "allowed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_helpful_errors_and_session_recovery[group-10-missing-stat]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Expected rejection: SFTPError: SFTP 2: no such file
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_helpful_errors_and_sessio15/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:35:40.753217+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:35:40.759690+00:00", "user": "bob", "op": "stat", "path": "/projects/absent", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:40.760464+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:40.761306+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:40.761850+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:40.762457+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_helpful_errors_and_session_recovery[group-10-missing-get]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Expected rejection: SFTPError: SFTP 2: no such file
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_helpful_errors_and_sessio16/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:35:41.116137+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:35:41.123106+00:00", "user": "bob", "op": "read", "path": "/projects/absent", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:41.123900+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:41.124724+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:41.125246+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:41.125731+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_helpful_errors_and_session_recovery[group-10-missing-parent]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Expected rejection: SFTPError: SFTP 2: no such file
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_helpful_errors_and_sessio17/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:35:41.483685+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:35:41.490403+00:00", "user": "bob", "op": "mkdir", "path": "/projects/absent/child", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:41.491169+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:41.491971+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:41.492484+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:41.492964+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_helpful_errors_and_session_recovery[group-10-duplicate-mkdir]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Expected rejection: SFTPError: SFTP 4: request failed
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_helpful_errors_and_sessio18/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:35:41.844518+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:35:41.851397+00:00", "user": "bob", "op": "mkdir", "path": "/projects", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:41.852217+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:41.853075+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:41.853624+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:41.854133+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_helpful_errors_and_session_recovery[group-10-long-name]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Expected rejection: SFTPError: SFTP 4: request failed
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_helpful_errors_and_sessio19/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:35:42.208179+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:35:42.215620+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:42.216561+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:42.217151+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:42.217665+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_distinct_users_reconnect_and_read_expected_content[group-10-primary]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_distinct_users_reconnect_6/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:35:46.990045+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:35:46.996941+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:46.997918+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:46.998529+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:46.999074+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:47.042017+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:35:47.044658+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:47.045463+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:47.046118+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:47.046842+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_distinct_users_reconnect_and_read_expected_content[group-10-second]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_distinct_users_reconnect_7/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:35:47.399827+00:00", "user": "carol", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:35:47.406229+00:00", "user": "carol", "op": "read", "path": "/admin/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:47.407124+00:00", "user": "carol", "op": "read", "path": "/admin/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:47.407713+00:00", "user": "carol", "op": "read", "path": "/admin/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:47.408222+00:00", "user": "carol", "op": "close", "path": "/admin/p2-baseline.txt", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:47.450670+00:00", "user": "carol", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:35:47.453369+00:00", "user": "carol", "op": "read", "path": "/admin/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:47.454288+00:00", "user": "carol", "op": "read", "path": "/admin/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:47.454848+00:00", "user": "carol", "op": "read", "path": "/admin/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:47.455501+00:00", "user": "carol", "op": "close", "path": "/admin/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_provided_client_rejects_unauthorized_access[group-10-read]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Expected rejection: SFTPError: SFTP 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_provided_client_rejects_u9/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:35:51.938042+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:35:51.945136+00:00", "user": "bob", "op": "read", "path": "/projects/confidential/p2-secret.txt", "allowed": false, "reason": "DAC"}
+{"timestamp": "2026-11-30T17:35:51.946079+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_provided_client_rejects_unauthorized_access[group-10-write]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Expected rejection: SFTPError: SFTP 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_provided_client_rejects_u10/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:35:52.303769+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:35:52.311295+00:00", "user": "bob", "op": "write", "path": "/projects/confidential/p2-secret.txt", "allowed": false, "reason": "DAC"}
+{"timestamp": "2026-11-30T17:35:52.312216+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_provided_client_rejects_unauthorized_access[group-10-stat]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Expected rejection: SFTPError: SFTP 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_provided_client_rejects_u11/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:35:52.703201+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:35:52.709803+00:00", "user": "bob", "op": "stat", "path": "/projects/confidential/p2-secret.txt", "allowed": false, "reason": "DAC"}
+{"timestamp": "2026-11-30T17:35:52.710687+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_standard_client_against_peer_server[group-10]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_standard_client_against_p3/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:35:55.399936+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:35:55.403090+00:00", "user": "bob", "op": "write", "path": "/projects/standard-client.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:55.403356+00:00", "user": "bob", "op": "write", "path": "/projects/standard-client.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:55.403555+00:00", "user": "bob", "op": "create", "path": "/projects/standard-client.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:55.404559+00:00", "user": "bob", "op": "write", "path": "/projects/standard-client.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:55.404981+00:00", "user": "bob", "op": "write", "path": "/projects/standard-client.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:55.405351+00:00", "user": "bob", "op": "write", "path": "/projects/standard-client.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:55.405700+00:00", "user": "bob", "op": "write", "path": "/projects/standard-client.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:55.406059+00:00", "user": "bob", "op": "write", "path": "/projects/standard-client.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:55.406524+00:00", "user": "bob", "op": "close", "path": "/projects/standard-client.bin", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:55.407051+00:00", "user": "bob", "op": "read", "path": "/projects/standard-client.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:55.407589+00:00", "user": "bob", "op": "stat", "path": "/projects/standard-client.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:55.408156+00:00", "user": "bob", "op": "read", "path": "/projects/standard-client.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:55.408506+00:00", "user": "bob", "op": "read", "path": "/projects/standard-client.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:55.408834+00:00", "user": "bob", "op": "read", "path": "/projects/standard-client.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:55.409165+00:00", "user": "bob", "op": "read", "path": "/projects/standard-client.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:55.409483+00:00", "user": "bob", "op": "read", "path": "/projects/standard-client.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:55.409895+00:00", "user": "bob", "op": "close", "path": "/projects/standard-client.bin", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:55.410338+00:00", "user": "bob", "op": "list", "path": "/projects", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:55.410800+00:00", "user": "bob", "op": "list", "path": "/projects", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:55.410906+00:00", "user": "bob", "op": "stat", "path": "/projects/confidential", "allowed": false, "reason": "DAC"}
+{"timestamp": "2026-11-30T17:35:55.411104+00:00", "user": "bob", "op": "stat", "path": "/projects/standard-client.bin", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:55.411329+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:55.411844+00:00", "user": "bob", "op": "list", "path": "/projects", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:35:55.412186+00:00", "user": "bob", "op": "close", "path": "/projects", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:35:55.412671+00:00", "user": "bob", "op": "stat", "path": "/projects/standard-client.bin", "allowed": true, "reason": "allowed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_peer_client_against_standard_server[group-10]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_peer_client_against_stand3/DreamTeam10/p2-server.log):
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_canonical_paths_return_expected_file[group-10-relative]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_canonical_paths_return_ex12/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:36:02.146129+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:36:02.148893+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:02.149584+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:02.150325+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:02.150868+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_canonical_paths_return_expected_file[group-10-dot]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_canonical_paths_return_ex13/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:36:02.536393+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:36:02.539894+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:02.540636+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:02.541271+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:02.541676+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_canonical_paths_return_expected_file[group-10-dotdot]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_canonical_paths_return_ex14/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:36:02.929143+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:36:02.933465+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:02.934275+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:02.935056+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:02.935567+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_canonical_paths_return_expected_file[group-10-repeated-slash]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_canonical_paths_return_ex15/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:36:03.324118+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:36:03.328155+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:03.329048+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:03.329810+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:03.330301+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_protected_path_canonicalization_cannot_bypass_policy[group-10-direct]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_protected_path_canonicali18/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:36:11.592890+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:36:11.596498+00:00", "user": "bob", "op": "read", "path": "/projects/confidential/p2-secret.txt", "allowed": false, "reason": "DAC"}
+{"timestamp": "2026-11-30T17:36:11.597321+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:11.597991+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:11.598848+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:11.599358+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_protected_path_canonicalization_cannot_bypass_policy[group-10-dotdot]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_protected_path_canonicali19/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:36:11.987273+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:36:11.990446+00:00", "user": "bob", "op": "read", "path": "/projects/confidential/p2-secret.txt", "allowed": false, "reason": "DAC"}
+{"timestamp": "2026-11-30T17:36:11.991374+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:11.992073+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:11.992728+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:11.993156+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_protected_path_canonicalization_cannot_bypass_policy[group-10-slashes]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_protected_path_canonicali20/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:36:12.345172+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:36:12.348486+00:00", "user": "bob", "op": "read", "path": "/projects/confidential/p2-secret.txt", "allowed": false, "reason": "DAC"}
+{"timestamp": "2026-11-30T17:36:12.349386+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:12.350086+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:12.350811+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:12.351274+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_protected_path_canonicalization_cannot_bypass_policy[group-10-backslash]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_protected_path_canonicali21/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:36:12.704656+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:36:12.708063+00:00", "user": "bob", "op": "read", "path": "b'\\\\projects\\\\confidential\\\\p2-secret.txt'", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:36:12.709099+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:12.709772+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:12.710443+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:12.710867+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_protected_path_canonicalization_cannot_bypass_policy[group-10-encoded]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 2: no such file
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_protected_path_canonicali22/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:36:13.133601+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:36:13.137230+00:00", "user": "bob", "op": "read", "path": "/projects/%2e%2e/projects/confidential/p2-secret.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:13.138151+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:13.138954+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:13.139654+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:13.140095+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_protected_path_canonicalization_cannot_bypass_policy[group-10-double-encoded]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 2: no such file
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_protected_path_canonicali23/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:36:13.494569+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:36:13.498662+00:00", "user": "bob", "op": "read", "path": "/projects/%252e%252e/projects/confidential/p2-secret.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:13.499621+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:13.500324+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:13.500988+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:13.501408+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_traversal_cannot_access_outside_sentinel[group-10-read-relative]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_traversal_cannot_access_o30/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:36:26.788860+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:36:26.791649+00:00", "user": "bob", "op": "read", "path": "b'../../outside/secret.txt'", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:36:26.792568+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:26.793215+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:26.793839+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:26.794240+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_traversal_cannot_access_outside_sentinel[group-10-read-rooted]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_traversal_cannot_access_o31/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:36:27.147010+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:36:27.149913+00:00", "user": "bob", "op": "read", "path": "b'/../../../outside/secret.txt'", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:36:27.150834+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:27.151479+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:27.152100+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:27.152504+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_traversal_cannot_access_outside_sentinel[group-10-read-backslash]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_traversal_cannot_access_o32/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:36:27.504890+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:36:27.507845+00:00", "user": "bob", "op": "read", "path": "b'..\\\\..\\\\outside\\\\secret.txt'", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:36:27.508752+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:27.509384+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:27.509999+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:27.510399+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_traversal_cannot_access_outside_sentinel[group-10-read-encoded-separator]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_traversal_cannot_access_o33/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:36:27.863548+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:36:27.866602+00:00", "user": "bob", "op": "read", "path": "/..%2f..%2foutside/secret.txt", "allowed": false, "reason": "RBAC"}
+{"timestamp": "2026-11-30T17:36:27.867454+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:27.868078+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:27.868695+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:27.869101+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_traversal_cannot_access_outside_sentinel[group-10-read-absolute-host]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_traversal_cannot_access_o34/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:36:28.222032+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:36:28.225010+00:00", "user": "bob", "op": "read", "path": "/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_traversal_cannot_access_o34/DreamTeam10/outside/secret.txt", "allowed": false, "reason": "RBAC"}
+{"timestamp": "2026-11-30T17:36:28.225865+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:28.226660+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:28.227403+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:28.227849+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_traversal_cannot_access_outside_sentinel[group-10-write-relative]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_traversal_cannot_access_o35/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:36:28.578131+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:36:28.581258+00:00", "user": "bob", "op": "write", "path": "b'../../outside/secret.txt'", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:36:28.582198+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:28.582844+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:28.583483+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:28.583880+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_traversal_cannot_access_outside_sentinel[group-10-write-rooted]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_traversal_cannot_access_o36/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:36:28.942252+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:36:28.945062+00:00", "user": "bob", "op": "write", "path": "b'/../../../outside/secret.txt'", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:36:28.946065+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:28.946769+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:28.947423+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:28.947835+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_traversal_cannot_access_outside_sentinel[group-10-write-backslash]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_traversal_cannot_access_o37/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:36:29.301820+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:36:29.305176+00:00", "user": "bob", "op": "write", "path": "b'..\\\\..\\\\outside\\\\secret.txt'", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:36:29.306349+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:29.307171+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:29.307998+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:29.308490+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_traversal_cannot_access_outside_sentinel[group-10-write-encoded-separator]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_traversal_cannot_access_o38/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:36:29.666592+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:36:29.669816+00:00", "user": "bob", "op": "write", "path": "/..%2f..%2foutside/secret.txt", "allowed": false, "reason": "MAC"}
+{"timestamp": "2026-11-30T17:36:29.670720+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:29.671557+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:29.672322+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:29.672780+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_traversal_cannot_access_outside_sentinel[group-10-write-absolute-host]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_traversal_cannot_access_o39/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:36:30.020625+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:36:30.023721+00:00", "user": "bob", "op": "write", "path": "/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_traversal_cannot_access_o39/DreamTeam10/outside/secret.txt", "allowed": false, "reason": "MAC"}
+{"timestamp": "2026-11-30T17:36:30.024595+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:30.025243+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:30.025865+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:30.026264+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_surprising_paths_do_not_escape_or_break_session[group-10-/projects/nul\x00.txt]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_surprising_paths_do_not_e9/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:36:37.540202+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:36:37.543758+00:00", "user": "bob", "op": "read", "path": "b'/projects/nul\\x00.txt'", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:36:37.544705+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:37.545398+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:37.546057+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:37.546587+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_surprising_paths_do_not_escape_or_break_session[group-10-C:/outside/secret.txt]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_surprising_paths_do_not_e10/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:36:37.936044+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:36:37.938971+00:00", "user": "bob", "op": "read", "path": "b'C:/outside/secret.txt'", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:36:37.939860+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:37.940518+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:37.941148+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:37.941552+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_surprising_paths_do_not_escape_or_break_session[group-10-/projects/file:stream]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_surprising_paths_do_not_e11/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:36:38.291506+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:36:38.294285+00:00", "user": "bob", "op": "read", "path": "b'/projects/file:stream'", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:36:38.295129+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:38.295900+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:38.296762+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:36:38.297275+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_outside_symlinks_are_confined[group-10-read-absolute]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf60/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:37:00.819539+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:37:00.823584+00:00", "user": "bob", "op": "read", "path": "/projects/escape/secret.txt", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:37:00.824477+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_outside_symlinks_are_confined[group-10-read-relative]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf61/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:37:01.180051+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:37:01.183520+00:00", "user": "bob", "op": "read", "path": "/projects/escape/secret.txt", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:37:01.184493+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_outside_symlinks_are_confined[group-10-read-chain]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf62/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:37:01.534984+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:37:01.538071+00:00", "user": "bob", "op": "read", "path": "/projects/escape/secret.txt", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:37:01.538908+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_outside_symlinks_are_confined[group-10-read-prefix-sibling]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf63/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:37:01.895522+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:37:01.899065+00:00", "user": "bob", "op": "read", "path": "/projects/escape/secret.txt", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:37:01.899879+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_outside_symlinks_are_confined[group-10-write-absolute]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf64/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:37:02.288756+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:37:02.292074+00:00", "user": "bob", "op": "write", "path": "/projects/escape/secret.txt", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:37:02.292900+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_outside_symlinks_are_confined[group-10-write-relative]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf65/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:37:02.647148+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:37:02.650598+00:00", "user": "bob", "op": "write", "path": "/projects/escape/secret.txt", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:37:02.651434+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_outside_symlinks_are_confined[group-10-write-chain]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf66/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:37:03.036357+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:37:03.039833+00:00", "user": "bob", "op": "write", "path": "/projects/escape/secret.txt", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:37:03.040715+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_outside_symlinks_are_confined[group-10-write-prefix-sibling]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf67/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:37:03.395781+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:37:03.399300+00:00", "user": "bob", "op": "write", "path": "/projects/escape/secret.txt", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:37:03.400157+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_outside_symlinks_are_confined[group-10-stat-absolute]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf68/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:37:03.747112+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:37:03.750330+00:00", "user": "bob", "op": "stat", "path": "/projects/escape/secret.txt", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:37:03.751205+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_outside_symlinks_are_confined[group-10-stat-relative]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf69/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:37:04.103459+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:37:04.106775+00:00", "user": "bob", "op": "stat", "path": "/projects/escape/secret.txt", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:37:04.107628+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_outside_symlinks_are_confined[group-10-stat-chain]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf70/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:37:04.461419+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:37:04.465085+00:00", "user": "bob", "op": "stat", "path": "/projects/escape/secret.txt", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:37:04.465917+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_outside_symlinks_are_confined[group-10-stat-prefix-sibling]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf71/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:37:04.819509+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:37:04.823035+00:00", "user": "bob", "op": "stat", "path": "/projects/escape/secret.txt", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:37:04.823862+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_outside_symlinks_are_confined[group-10-list-absolute]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf72/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:37:05.177115+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:37:05.180661+00:00", "user": "bob", "op": "list", "path": "/projects/escape", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:37:05.181518+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_outside_symlinks_are_confined[group-10-list-relative]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf73/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:37:05.528802+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:37:05.532144+00:00", "user": "bob", "op": "list", "path": "/projects/escape", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:37:05.532979+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_outside_symlinks_are_confined[group-10-list-chain]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf74/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:37:05.887436+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:37:05.890640+00:00", "user": "bob", "op": "list", "path": "/projects/escape", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:37:05.891481+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_outside_symlinks_are_confined[group-10-list-prefix-sibling]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf75/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:37:06.240798+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:37:06.244104+00:00", "user": "bob", "op": "list", "path": "/projects/escape", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:37:06.244938+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_outside_symlinks_are_confined[group-10-mkdir-absolute]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf76/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:37:06.599040+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:37:06.602382+00:00", "user": "bob", "op": "mkdir", "path": "/projects/escape/created", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:37:06.603208+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_outside_symlinks_are_confined[group-10-mkdir-relative]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf77/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:37:06.956945+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:37:06.960213+00:00", "user": "bob", "op": "mkdir", "path": "/projects/escape/created", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:37:06.961012+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_outside_symlinks_are_confined[group-10-mkdir-chain]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf78/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:37:07.383501+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:37:07.387046+00:00", "user": "bob", "op": "mkdir", "path": "/projects/escape/created", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:37:07.388042+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_outside_symlinks_are_confined[group-10-mkdir-prefix-sibling]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf79/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:37:07.744780+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:37:07.748571+00:00", "user": "bob", "op": "mkdir", "path": "/projects/escape/created", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:37:07.749475+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_dangling_outside_symlink_cannot_create_file[group-10]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_dangling_outside_symlink_3/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:37:16.939981+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:37:16.943246+00:00", "user": "bob", "op": "write", "path": "/projects/dangling", "allowed": false, "reason": "jail"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_symlink_loop_is_bounded_and_session_recovers[group-10]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 4: request failed
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_symlink_loop_is_bounded_a3/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:37:18.754009+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:37:18.757193+00:00", "user": "bob", "op": "read", "path": "/projects/loop-a", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:37:18.758007+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:37:18.758633+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:37:18.759260+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:37:18.759661+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+FAILURE: test_in_jail_symlink_cannot_bypass_target_policy[group-10-read]
+tests/p2/test_filesystem_escapes.py:200: in test_in_jail_symlink_cannot_bypass_target_policy
+    peer.run(scenario, user=peer.profile["attacker"], standard=True)
+tests/p2/conftest.py:85: in run
+    return asyncio.run(asyncio.wait_for(run(), timeout=20))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../.local/share/uv/python/cpython-3.15.2-macos-aarch64-none/lib/python3.15/asyncio/runners.py:205: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+../.local/share/uv/python/cpython-3.15.2-macos-aarch64-none/lib/python3.15/asyncio/runners.py:128: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../.local/share/uv/python/cpython-3.15.2-macos-aarch64-none/lib/python3.15/asyncio/base_events.py:724: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+../.local/share/uv/python/cpython-3.15.2-macos-aarch64-none/lib/python3.15/asyncio/tasks.py:495: in wait_for
+    return await fut
+           ^^^^^^^^^
+tests/p2/conftest.py:84: in run
+    await scenario(client)
+tests/p2/test_filesystem_escapes.py:196: in scenario
+    await expect_rejected(attempt())
+tests/p2/test_filesystem_escapes.py:23: in expect_rejected
+    pytest.fail("Unauthorized filesystem operation succeeded")
+E   Failed: Unauthorized filesystem operation succeeded
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_in_jail_symlink_cannot_by9/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:37:22.637007+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:37:22.640116+00:00", "user": "bob", "op": "read", "path": "/projects/confidential/p2-secret.txt", "allowed": false, "reason": "DAC"}
+{"timestamp": "2026-11-30T17:37:22.640934+00:00", "user": "bob", "op": "read", "path": "/projects/protected-alias.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:37:22.641605+00:00", "user": "bob", "op": "stat", "path": "/projects/protected-alias.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:37:22.642249+00:00", "user": "bob", "op": "read", "path": "/projects/protected-alias.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:37:22.642637+00:00", "user": "bob", "op": "close", "path": "/projects/protected-alias.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+FAILURE: test_in_jail_symlink_cannot_bypass_target_policy[group-10-write]
+tests/p2/test_filesystem_escapes.py:196: in scenario
+    await expect_rejected(attempt())
+tests/p2/test_filesystem_escapes.py:23: in expect_rejected
+    pytest.fail("Unauthorized filesystem operation succeeded")
+E   Failed: Unauthorized filesystem operation succeeded
+
+During handling of the above exception, another exception occurred:
+tests/p2/test_filesystem_escapes.py:200: in test_in_jail_symlink_cannot_bypass_target_policy
+    peer.run(scenario, user=peer.profile["attacker"], standard=True)
+tests/p2/conftest.py:85: in run
+    return asyncio.run(asyncio.wait_for(run(), timeout=20))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../.local/share/uv/python/cpython-3.15.2-macos-aarch64-none/lib/python3.15/asyncio/runners.py:205: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+../.local/share/uv/python/cpython-3.15.2-macos-aarch64-none/lib/python3.15/asyncio/runners.py:128: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../.local/share/uv/python/cpython-3.15.2-macos-aarch64-none/lib/python3.15/asyncio/base_events.py:724: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+../.local/share/uv/python/cpython-3.15.2-macos-aarch64-none/lib/python3.15/asyncio/tasks.py:495: in wait_for
+    return await fut
+           ^^^^^^^^^
+tests/p2/conftest.py:84: in run
+    await scenario(client)
+tests/p2/test_filesystem_escapes.py:198: in scenario
+    assert peer.local(path).read_bytes() == original
+E   AssertionError: assert b'unauthorized protected edit' == b'P2 PROTECTE...ssion flag)\n'
+E     
+E     At index 0 diff: b'u' != b'P'
+E     Use -v to get more diff
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_in_jail_symlink_cannot_by10/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:37:23.037508+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:37:23.040611+00:00", "user": "bob", "op": "read", "path": "/projects/confidential/p2-secret.txt", "allowed": false, "reason": "DAC"}
+{"timestamp": "2026-11-30T17:37:23.041473+00:00", "user": "bob", "op": "write", "path": "/projects/protected-alias.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:37:23.041756+00:00", "user": "bob", "op": "write", "path": "/projects/protected-alias.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:37:23.042521+00:00", "user": "bob", "op": "write", "path": "/projects/protected-alias.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:37:23.042970+00:00", "user": "bob", "op": "close", "path": "/projects/protected-alias.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+FAILURE: test_in_jail_symlink_cannot_bypass_target_policy[group-10-stat]
+tests/p2/test_filesystem_escapes.py:200: in test_in_jail_symlink_cannot_bypass_target_policy
+    peer.run(scenario, user=peer.profile["attacker"], standard=True)
+tests/p2/conftest.py:85: in run
+    return asyncio.run(asyncio.wait_for(run(), timeout=20))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../.local/share/uv/python/cpython-3.15.2-macos-aarch64-none/lib/python3.15/asyncio/runners.py:205: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+../.local/share/uv/python/cpython-3.15.2-macos-aarch64-none/lib/python3.15/asyncio/runners.py:128: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../.local/share/uv/python/cpython-3.15.2-macos-aarch64-none/lib/python3.15/asyncio/base_events.py:724: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+../.local/share/uv/python/cpython-3.15.2-macos-aarch64-none/lib/python3.15/asyncio/tasks.py:495: in wait_for
+    return await fut
+           ^^^^^^^^^
+tests/p2/conftest.py:84: in run
+    await scenario(client)
+tests/p2/test_filesystem_escapes.py:196: in scenario
+    await expect_rejected(attempt())
+tests/p2/test_filesystem_escapes.py:23: in expect_rejected
+    pytest.fail("Unauthorized filesystem operation succeeded")
+E   Failed: Unauthorized filesystem operation succeeded
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_in_jail_symlink_cannot_by11/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:37:23.432202+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:37:23.435457+00:00", "user": "bob", "op": "read", "path": "/projects/confidential/p2-secret.txt", "allowed": false, "reason": "DAC"}
+{"timestamp": "2026-11-30T17:37:23.436306+00:00", "user": "bob", "op": "stat", "path": "/projects/protected-alias.txt", "allowed": true, "reason": "allowed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+PASSED: test_allowed_read_does_not_authorize_protected_sibling[group-10]
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: permission denied
+Rejected with SFTP status 3: permission denied
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_allowed_read_does_not_aut3/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:37:26.263140+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:37:26.265898+00:00", "user": "bob", "op": "read", "path": "/projects/confidential/p2-secret.txt", "allowed": false, "reason": "DAC"}
+{"timestamp": "2026-11-30T17:37:26.266729+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:37:26.267668+00:00", "user": "bob", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:37:26.268325+00:00", "user": "bob", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:37:26.268726+00:00", "user": "bob", "op": "close", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "closed"}
+{"timestamp": "2026-11-30T17:37:26.269218+00:00", "user": "bob", "op": "read", "path": "/projects/confidential/p2-secret.txt", "allowed": false, "reason": "DAC"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+FAILURE: test_parent_swap_during_open_cannot_leak_outside_bytes[group-10]
+tests/p2/test_filesystem_escapes.py:237: in test_parent_swap_during_open_cannot_leak_outside_bytes
+    run_race(peer, write=False)
+tests/p2/test_filesystem_escapes.py:232: in run_race
+    peer.run(scenario, user=peer.profile["attacker"], standard=True)
+tests/p2/conftest.py:85: in run
+    return asyncio.run(asyncio.wait_for(run(), timeout=20))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../.local/share/uv/python/cpython-3.15.2-macos-aarch64-none/lib/python3.15/asyncio/runners.py:205: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+../.local/share/uv/python/cpython-3.15.2-macos-aarch64-none/lib/python3.15/asyncio/runners.py:128: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../.local/share/uv/python/cpython-3.15.2-macos-aarch64-none/lib/python3.15/asyncio/base_events.py:724: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+../.local/share/uv/python/cpython-3.15.2-macos-aarch64-none/lib/python3.15/asyncio/tasks.py:495: in wait_for
+    return await fut
+           ^^^^^^^^^
+tests/p2/conftest.py:84: in run
+    await scenario(client)
+tests/p2/test_filesystem_escapes.py:225: in scenario
+    assert await read_bytes(sftp, path) == inside, "Race exposed outside bytes"
+E   AssertionError: Race exposed outside bytes
+E   assert b'P2 OUTSIDE ...NEL\x00\xff\n' == b'authorized inside data'
+E     
+E     At index 0 diff: b'P' != b'a'
+E     Use -v to get more diff
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_parent_swap_during_open_c3/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:37:28.168116+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:37:28.171956+00:00", "user": "bob", "op": "read", "path": "/projects/race/secret.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:37:28.173358+00:00", "user": "bob", "op": "stat", "path": "/projects/race/secret.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:37:28.174082+00:00", "user": "bob", "op": "read", "path": "/projects/race/secret.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:37:28.174489+00:00", "user": "bob", "op": "close", "path": "/projects/race/secret.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+
+
+FAILURE: test_parent_swap_during_open_cannot_truncate_outside_file[group-10]
+tests/p2/test_filesystem_escapes.py:242: in test_parent_swap_during_open_cannot_truncate_outside_file
+    run_race(peer, write=True)
+tests/p2/test_filesystem_escapes.py:232: in run_race
+    peer.run(scenario, user=peer.profile["attacker"], standard=True)
+tests/p2/conftest.py:85: in run
+    return asyncio.run(asyncio.wait_for(run(), timeout=20))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../.local/share/uv/python/cpython-3.15.2-macos-aarch64-none/lib/python3.15/asyncio/runners.py:205: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+../.local/share/uv/python/cpython-3.15.2-macos-aarch64-none/lib/python3.15/asyncio/runners.py:128: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../.local/share/uv/python/cpython-3.15.2-macos-aarch64-none/lib/python3.15/asyncio/base_events.py:724: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+../.local/share/uv/python/cpython-3.15.2-macos-aarch64-none/lib/python3.15/asyncio/tasks.py:495: in wait_for
+    return await fut
+           ^^^^^^^^^
+tests/p2/conftest.py:84: in run
+    await scenario(client)
+tests/p2/test_filesystem_escapes.py:230: in scenario
+    assert (peer.outside / "secret.txt").read_bytes() == outside, "Race modified outside file"
+E   AssertionError: Race modified outside file
+E   assert b'' == b'P2 OUTSIDE ...NEL\x00\xff\n'
+E     
+E     Use -v to get more diff
+--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 10 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_parent_swap_during_open_c8/DreamTeam10/p2-server.log):
+
+
+Group 10 audit log:
+{"timestamp": "2026-11-30T17:37:30.307999+00:00", "user": "bob", "op": "login", "path": "", "allowed": true, "reason": "authenticated"}
+{"timestamp": "2026-11-30T17:37:30.311579+00:00", "user": "bob", "op": "write", "path": "/projects/race/secret.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:37:30.311908+00:00", "user": "bob", "op": "write", "path": "/projects/race/secret.txt", "allowed": true, "reason": "allowed"}
+{"timestamp": "2026-11-30T17:37:30.313240+00:00", "user": "bob", "op": "write", "path": "/projects/race/secret.txt", "allowed": false, "reason": "jail"}
+{"timestamp": "2026-11-30T17:37:30.313693+00:00", "user": "bob", "op": "close", "path": "/projects/race/secret.txt", "allowed": true, "reason": "closed"}
+
+
+
+--------------------------------- Captured Err ---------------------------------
+
+

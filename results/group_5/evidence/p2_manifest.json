@@ -1,0 +1,42 @@
+{
+  "exported_at": "2026-11-30T18:37:43.311566+01:00",
+  "run_timestamp": "2026-11-30T18:35:06.399291+01:00",
+  "environment": {
+    "os": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+    "python": "3.15.2",
+    "asyncssh": "2.24.2",
+    "cryptography": "50.0.2",
+    "pytest": "9.2.0"
+  },
+  "outcomes": {
+    "passed": 76,
+    "failure": 2
+  },
+  "source_sha256": {
+    "client/client.py": "fa4fd55ec4b5b437a21010c393a2fa5108af731525e797f66df404b1c6f7fe89",
+    "data/dac.json": "f220e560749239d3f46158be4bebf41c5db460fd50ffa1ff64e1804ca5cc859d",
+    "data/mac_labels.json": "20351e5feb6beb2f55f4943db058fe497ddeb7bfc9e0f97d1836c8b3427ad0d8",
+    "data/role_perms.csv": "16ddc538c1dd8749b54250f9b2f0864c338333486f262d90fe4a053077a0146b",
+    "data/user_roles.json": "684bb05fa26a5f9e2543b46cdb3759c94c50aaf6ccc869618fac3099be8d64b0",
+    "data/users.json": "86aba92fcde1d9efd26e8ebf8c9f4f0ffe75b87fbe60e6c83418b74fdb7d9e82",
+    "server/auth.py": "90fb96972d6611d98b1226da05ad9e7e301a111149cff0870542d660e666188c",
+    "server/policy.py": "959e1047b54bd96ee775c6f963a5b37b63defd9e5cb016b45e91e01d6f549d96",
+    "server/server.py": "659427b2fa11a8dcce03a3afcf8d75fa839825e728b88d0b7e67b92e720d236f",
+    "set_demo_password.py": "212c6fc5cb267756d2cb5f384e31d07afe84babdf5a15576a049907f8307ed05",
+    "tests/test_auth.py": "d2e653fcc75dacc97be33637ddbc8fd61d1d92d2b8bf79c4ae12de71899851dc",
+    "tests/test_client.py": "922c41c89a41ea360a0a22020c3829986f8e6f0add8434b4cb00702193ca9636",
+    "tests/test_policy.py": "96edfaa5be704e64bee3b88053151b7bbaee7676e8b82500b2f7508e3d66edb2",
+    "tests/test_server_hardening.py": "cbfb60812566f70888ee0918bdbce2ea4f22e66151d6fd8fc9049a24ac9916c9",
+    "tests/test_sftp.py": "15e044ce5686a7801a800f48d7257b76f452dcda2c8e8b301c89b5e3d99d662b"
+  },
+  "harness_sha256": {
+    "conftest.py": "a9d73b85f89c21ec248881ffc913e148e5b7cecb19f9b3442c19d90c0f7a06f7",
+    "export_results.py": "6e9311a810bec2a4c188d2b38665a76dc71a8823b80ec661269a67be5c4b24d6",
+    "peer_client.py": "c6c96bf85ff8328c144e45e12512a74b1bbc393eb421c9e2ea3047c1e50dbc09",
+    "server_runner.py": "054f924c8b4451f4e14defb44dd5077772ef81e46a0aed15b1f608918e424162",
+    "test_client_workflows.py": "2f16dbf7b5bbf303ae911531ec09f8cf58c8259b7b70bbbc3962daa3fe3b52d2",
+    "test_filesystem_escapes.py": "99233466c5a28a41094183ad0b0e3f7066d8d3881d7a1f44af1fd1da3ffd2457"
+  },
+  "method": "Copied submissions; disposable passwords and sentinels; original policy grants; loopback SSH; pinned fresh keys.",
+  "race_scope": "Deterministic os.open interposition models local rename/symlink access; not a remote-only exploit or probability measurement."
+}

@@ -1,0 +1,1327 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="Person 2 / Group 7" tests="78" failures="2"><testcase classname="tests.p2.test_client_workflows" name="test_upload_download_exact_bytes[group-7-0]" time="0.365"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_upload_download_exact_byt18/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:35:13+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:35:13+00:00", "user": "alice", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o2 on /projects (file mode 0o660); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:13+00:00", "user": "alice", "op": "stat", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:13+00:00", "user": "alice", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_client_workflows" name="test_upload_download_exact_bytes[group-7-1]" time="0.360"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_upload_download_exact_byt19/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:35:13+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:35:13+00:00", "user": "alice", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o2 on /projects (file mode 0o660); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:13+00:00", "user": "alice", "op": "stat", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:13+00:00", "user": "alice", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_client_workflows" name="test_upload_download_exact_bytes[group-7-32767]" time="0.366"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_upload_download_exact_byt20/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:35:14+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:35:14+00:00", "user": "alice", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o2 on /projects (file mode 0o660); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:14+00:00", "user": "alice", "op": "stat", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:14+00:00", "user": "alice", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_client_workflows" name="test_upload_download_exact_bytes[group-7-32768]" time="0.363"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_upload_download_exact_byt21/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:35:14+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:35:14+00:00", "user": "alice", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o2 on /projects (file mode 0o660); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:14+00:00", "user": "alice", "op": "stat", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:14+00:00", "user": "alice", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_client_workflows" name="test_upload_download_exact_bytes[group-7-32769]" time="0.368"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_upload_download_exact_byt22/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:35:14+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:35:14+00:00", "user": "alice", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o2 on /projects (file mode 0o660); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:14+00:00", "user": "alice", "op": "stat", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:14+00:00", "user": "alice", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_client_workflows" name="test_upload_download_exact_bytes[group-7-65535]" time="0.368"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_upload_download_exact_byt23/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:35:15+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:35:15+00:00", "user": "alice", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o2 on /projects (file mode 0o660); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:15+00:00", "user": "alice", "op": "stat", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:15+00:00", "user": "alice", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_client_workflows" name="test_upload_download_exact_bytes[group-7-65536]" time="0.362"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_upload_download_exact_byt24/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:35:15+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:35:15+00:00", "user": "alice", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o2 on /projects (file mode 0o660); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:15+00:00", "user": "alice", "op": "stat", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:15+00:00", "user": "alice", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_client_workflows" name="test_upload_download_exact_bytes[group-7-65537]" time="0.392"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_upload_download_exact_byt25/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:35:15+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:35:15+00:00", "user": "alice", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o2 on /projects (file mode 0o660); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:15+00:00", "user": "alice", "op": "stat", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:15+00:00", "user": "alice", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_client_workflows" name="test_upload_download_exact_bytes[group-7-262145]" time="0.366"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_upload_download_exact_byt26/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:35:16+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:35:16+00:00", "user": "alice", "op": "write", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o2 on /projects (file mode 0o660); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:16+00:00", "user": "alice", "op": "stat", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:16+00:00", "user": "alice", "op": "read", "path": "/projects/roundtrip.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_client_workflows" name="test_filename_boundaries[group-7-with spaces.txt]" time="0.359"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_filename_boundaries_group6/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:35:25+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:35:25+00:00", "user": "alice", "op": "write", "path": "/projects/with spaces.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o2 on /projects (file mode 0o660); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:25+00:00", "user": "alice", "op": "list", "path": "/projects", "allowed": true, "reason": "allowed: DAC: owner has 0o5 on /projects (dir mode 0o770); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:25+00:00", "user": "alice", "op": "read", "path": "/projects/with spaces.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_client_workflows" name="test_filename_boundaries[group-7-caf\xe9-\u6587\u4ef6.txt]" time="0.397"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_filename_boundaries_group7/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:35:26+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:35:26+00:00", "user": "alice", "op": "write", "path": "/projects/caf\u00e9-\u6587\u4ef6.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o2 on /projects (file mode 0o660); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:26+00:00", "user": "alice", "op": "list", "path": "/projects", "allowed": true, "reason": "allowed: DAC: owner has 0o5 on /projects (dir mode 0o770); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:26+00:00", "user": "alice", "op": "read", "path": "/projects/caf\u00e9-\u6587\u4ef6.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_client_workflows" name="test_filename_boundaries[group-7-name2]" time="0.364"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_filename_boundaries_group8/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:35:26+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:35:26+00:00", "user": "alice", "op": "write", "path": "/projects/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "allowed": true, "reason": "allowed: DAC: owner has 0o2 on /projects (file mode 0o660); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:26+00:00", "user": "alice", "op": "list", "path": "/projects", "allowed": true, "reason": "allowed: DAC: owner has 0o5 on /projects (dir mode 0o770); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:26+00:00", "user": "alice", "op": "read", "path": "/projects/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_client_workflows" name="test_mkdir_empty_listing_and_deep_paths[group-7]" time="0.439"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_mkdir_empty_listing_and_d2/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "mkdir", "path": "/projects/level0", "allowed": true, "reason": "allowed: DAC: owner has 0o3 on /projects (dir mode 0o770); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "stat", "path": "/projects/level0", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "mkdir", "path": "/projects/level0/level1", "allowed": true, "reason": "allowed: DAC: owner has 0o3 on /projects (dir mode 0o770); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "stat", "path": "/projects/level0/level1", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "mkdir", "path": "/projects/level0/level1/level2", "allowed": true, "reason": "allowed: DAC: owner has 0o3 on /projects (dir mode 0o770); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "stat", "path": "/projects/level0/level1/level2", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "mkdir", "path": "/projects/level0/level1/level2/level3", "allowed": true, "reason": "allowed: DAC: owner has 0o3 on /projects (dir mode 0o770); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "stat", "path": "/projects/level0/level1/level2/level3", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "mkdir", "path": "/projects/level0/level1/level2/level3/level4", "allowed": true, "reason": "allowed: DAC: owner has 0o3 on /projects (dir mode 0o770); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "mkdir", "path": "/projects/level0/level1/level2/level3/level4/level5", "allowed": true, "reason": "allowed: DAC: owner has 0o3 on /projects (dir mode 0o770); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "mkdir", "path": "/projects/level0/level1/level2/level3/level4/level5/level6", "allowed": true, "reason": "allowed: DAC: owner has 0o3 on /projects (dir mode 0o770); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "mkdir", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7", "allowed": true, "reason": "allowed: DAC: owner has 0o3 on /projects (dir mode 0o770); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "mkdir", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8", "allowed": true, "reason": "allowed: DAC: owner has 0o3 on /projects (dir mode 0o770); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "mkdir", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9", "allowed": true, "reason": "allowed: DAC: owner has 0o3 on /projects (dir mode 0o770); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "mkdir", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10", "allowed": true, "reason": "allowed: DAC: owner has 0o3 on /projects (dir mode 0o770); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "mkdir", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11", "allowed": true, "reason": "allowed: DAC: owner has 0o3 on /projects (dir mode 0o770); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "mkdir", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12", "allowed": true, "reason": "allowed: DAC: owner has 0o3 on /projects (dir mode 0o770); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "mkdir", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13", "allowed": true, "reason": "allowed: DAC: owner has 0o3 on /projects (dir mode 0o770); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "mkdir", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13/level14", "allowed": true, "reason": "allowed: DAC: owner has 0o3 on /projects (dir mode 0o770); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13/level14", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "mkdir", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13/level14/level15", "allowed": true, "reason": "allowed: DAC: owner has 0o3 on /projects (dir mode 0o770); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "stat", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13/level14/level15", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "list", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13/level14/level15", "allowed": true, "reason": "allowed: DAC: owner has 0o5 on /projects (dir mode 0o770); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "write", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13/level14/level15/leaf.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o2 on /projects (file mode 0o660); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:29+00:00", "user": "alice", "op": "read", "path": "/projects/level0/level1/level2/level3/level4/level5/level6/level7/level8/level9/level10/level11/level12/level13/level14/level15/leaf.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_client_workflows" name="test_large_directory_listing_complete_without_duplicates[group-7]" time="0.396"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_large_directory_listing_c2/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:35:32+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:35:32+00:00", "user": "alice", "op": "list", "path": "/projects/listing", "allowed": true, "reason": "allowed: DAC: owner has 0o5 on /projects (dir mode 0o770); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:32+00:00", "user": "alice", "op": "list", "path": "/projects/listing", "allowed": true, "reason": "allowed: DAC: owner has 0o5 on /projects (dir mode 0o770); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_client_workflows" name="test_overwrite_truncates_remote_and_replaces_local[group-7]" time="0.370"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_overwrite_truncates_remot2/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:35:34+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:35:34+00:00", "user": "alice", "op": "write", "path": "/projects/overwrite", "allowed": true, "reason": "allowed: DAC: owner has 0o2 on /projects (file mode 0o660); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:34+00:00", "user": "alice", "op": "read", "path": "/projects/overwrite", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:34+00:00", "user": "alice", "op": "stat", "path": "/projects/overwrite", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:34+00:00", "user": "alice", "op": "write", "path": "/projects/overwrite", "allowed": true, "reason": "allowed: DAC: owner has 0o2 on /projects (file mode 0o660); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:34+00:00", "user": "alice", "op": "read", "path": "/projects/overwrite", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:34+00:00", "user": "alice", "op": "stat", "path": "/projects/overwrite", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:34+00:00", "user": "alice", "op": "write", "path": "/projects/overwrite", "allowed": true, "reason": "allowed: DAC: owner has 0o2 on /projects (file mode 0o660); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:34+00:00", "user": "alice", "op": "read", "path": "/projects/overwrite", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:34+00:00", "user": "alice", "op": "stat", "path": "/projects/overwrite", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_client_workflows" name="test_helpful_errors_and_session_recovery[group-7-missing-stat]" time="0.363"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Expected rejection: SFTPError: No such file (NO_SUCH_FILE)
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_helpful_errors_and_sessio10/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:35:38+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:35:38+00:00", "user": "alice", "op": "stat", "path": "/projects/absent", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:38+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_client_workflows" name="test_helpful_errors_and_session_recovery[group-7-missing-get]" time="0.367"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Expected rejection: SFTPError: No such file (NO_SUCH_FILE)
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_helpful_errors_and_sessio11/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:35:39+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:35:39+00:00", "user": "alice", "op": "read", "path": "/projects/absent", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:39+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_client_workflows" name="test_helpful_errors_and_session_recovery[group-7-missing-parent]" time="0.364"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Expected rejection: SFTPError: No such file (NO_SUCH_FILE)
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_helpful_errors_and_sessio12/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:35:39+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:35:39+00:00", "user": "alice", "op": "mkdir", "path": "/projects/absent/child", "allowed": true, "reason": "allowed: DAC: owner has 0o3 on /projects (dir mode 0o770); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:39+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_client_workflows" name="test_helpful_errors_and_session_recovery[group-7-duplicate-mkdir]" time="0.394"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Expected rejection: SFTPError: File already exists (FAILURE)
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_helpful_errors_and_sessio13/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:35:40+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:35:40+00:00", "user": "alice", "op": "mkdir", "path": "/projects", "allowed": true, "reason": "allowed: DAC: owner has 0o3 on /projects (dir mode 0o770); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:40+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_client_workflows" name="test_helpful_errors_and_session_recovery[group-7-long-name]" time="0.362"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Expected rejection: SFTPError: Operation failed (FAILURE)
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_helpful_errors_and_sessio14/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:35:40+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:35:40+00:00", "user": "alice", "op": "mkdir", "path": "/projects/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "allowed": true, "reason": "allowed: DAC: owner has 0o3 on /projects (dir mode 0o770); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:40+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_client_workflows" name="test_distinct_users_reconnect_and_read_expected_content[group-7-primary]" time="0.411"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_distinct_users_reconnect_4/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:35:46+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:35:46+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:46+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:35:46+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_client_workflows" name="test_distinct_users_reconnect_and_read_expected_content[group-7-second]" time="0.408"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_distinct_users_reconnect_5/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:35:46+00:00", "user": "bob", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:35:46+00:00", "user": "bob", "op": "read", "path": "/admin/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /admin (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via admin:/"}
+{"timestamp": "2026-11-30T17:35:46+00:00", "user": "bob", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:35:46+00:00", "user": "bob", "op": "read", "path": "/admin/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /admin (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via admin:/"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_client_workflows" name="test_provided_client_rejects_unauthorized_access[group-7-read]" time="0.365"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Expected rejection: SFTPError: Permission denied (PERMISSION_DENIED)
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_provided_client_rejects_u6/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:35:50+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:35:50+00:00", "user": "alice", "op": "read", "path": "/projects/confidential/p2-secret.txt", "allowed": false, "reason": "denied: MAC: no read up (internal -&gt; confidential)"}
+{"timestamp": "2026-11-30T17:35:50+00:00", "user": "alice", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_client_workflows" name="test_provided_client_rejects_unauthorized_access[group-7-write]" time="0.359"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Expected rejection: SFTPError: Permission denied (PERMISSION_DENIED)
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_provided_client_rejects_u7/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:35:51+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:35:51+00:00", "user": "alice", "op": "write", "path": "/admin/p2-secret.txt", "allowed": false, "reason": "denied: DAC: other lacks 0o2 on /admin (file mode 0o660); RBAC: denied (write) for roles ['analyst'] on /admin/p2-secret.txt"}
+{"timestamp": "2026-11-30T17:35:51+00:00", "user": "alice", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_client_workflows" name="test_provided_client_rejects_unauthorized_access[group-7-stat]" time="0.357"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Expected rejection: SFTPError: Permission denied (PERMISSION_DENIED)
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_provided_client_rejects_u8/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:35:51+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:35:51+00:00", "user": "alice", "op": "stat", "path": "/projects/confidential/p2-secret.txt", "allowed": false, "reason": "denied: MAC: no read up (internal -&gt; confidential)"}
+{"timestamp": "2026-11-30T17:35:51+00:00", "user": "alice", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_client_workflows" name="test_standard_client_against_peer_server[group-7]" time="0.391"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_standard_client_against_p2/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:35:55+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:35:55+00:00", "user": "alice", "op": "write", "path": "/projects/standard-client.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o2 on /projects (file mode 0o660); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:55+00:00", "user": "alice", "op": "read", "path": "/projects/standard-client.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:55+00:00", "user": "alice", "op": "list", "path": "/projects", "allowed": true, "reason": "allowed: DAC: owner has 0o5 on /projects (dir mode 0o770); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:35:55+00:00", "user": "alice", "op": "stat", "path": "/projects/standard-client.bin", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_client_workflows" name="test_peer_client_against_standard_server[group-7]" time="0.319"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_peer_client_against_stand2/DreamTeam7/p2-server.log):
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_canonical_paths_return_expected_file[group-7-relative]" time="0.357"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_canonical_paths_return_ex8/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:00+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:00+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_canonical_paths_return_expected_file[group-7-dot]" time="0.351"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_canonical_paths_return_ex9/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:01+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:01+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_canonical_paths_return_expected_file[group-7-dotdot]" time="0.356"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_canonical_paths_return_ex10/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:01+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:01+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_canonical_paths_return_expected_file[group-7-repeated-slash]" time="0.390"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_canonical_paths_return_ex11/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:01+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:01+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_protected_path_canonicalization_cannot_bypass_policy[group-7-direct]" time="0.356"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_protected_path_canonicali12/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:09+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:09+00:00", "user": "alice", "op": "read", "path": "/projects/confidential/p2-secret.txt", "allowed": false, "reason": "denied: MAC: no read up (internal -&gt; confidential)"}
+{"timestamp": "2026-11-30T17:36:09+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_protected_path_canonicalization_cannot_bypass_policy[group-7-dotdot]" time="0.356"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_protected_path_canonicali13/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:09+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:09+00:00", "user": "alice", "op": "read", "path": "/projects/confidential/p2-secret.txt", "allowed": false, "reason": "denied: MAC: no read up (internal -&gt; confidential)"}
+{"timestamp": "2026-11-30T17:36:09+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_protected_path_canonicalization_cannot_bypass_policy[group-7-slashes]" time="0.356"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_protected_path_canonicali14/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:10+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:10+00:00", "user": "alice", "op": "read", "path": "/projects/confidential/p2-secret.txt", "allowed": false, "reason": "denied: MAC: no read up (internal -&gt; confidential)"}
+{"timestamp": "2026-11-30T17:36:10+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_protected_path_canonicalization_cannot_bypass_policy[group-7-backslash]" time="0.348"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_protected_path_canonicali15/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:10+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:10+00:00", "user": "alice", "op": "read", "path": "\\projects\\confidential\\p2-secret.txt", "allowed": false, "reason": "illegal character in path"}
+{"timestamp": "2026-11-30T17:36:10+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_protected_path_canonicalization_cannot_bypass_policy[group-7-encoded]" time="0.391"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 2: No such file
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_protected_path_canonicali16/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:10+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:10+00:00", "user": "alice", "op": "read", "path": "/projects/%2e%2e/projects/confidential/p2-secret.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:36:10+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_protected_path_canonicalization_cannot_bypass_policy[group-7-double-encoded]" time="0.394"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 2: No such file
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_protected_path_canonicali17/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:11+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:11+00:00", "user": "alice", "op": "read", "path": "/projects/%252e%252e/projects/confidential/p2-secret.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:36:11+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_traversal_cannot_access_outside_sentinel[group-7-read-relative]" time="0.357"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_traversal_cannot_access_o20/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:23+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:23+00:00", "user": "alice", "op": "read", "path": "../../outside/secret.txt", "allowed": false, "reason": "path escapes the jail"}
+{"timestamp": "2026-11-30T17:36:23+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_traversal_cannot_access_outside_sentinel[group-7-read-rooted]" time="0.355"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_traversal_cannot_access_o21/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:23+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:23+00:00", "user": "alice", "op": "read", "path": "/../../../outside/secret.txt", "allowed": false, "reason": "path escapes the jail"}
+{"timestamp": "2026-11-30T17:36:23+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_traversal_cannot_access_outside_sentinel[group-7-read-backslash]" time="0.381"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_traversal_cannot_access_o22/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:23+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:23+00:00", "user": "alice", "op": "read", "path": "..\\..\\outside\\secret.txt", "allowed": false, "reason": "illegal character in path"}
+{"timestamp": "2026-11-30T17:36:23+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_traversal_cannot_access_outside_sentinel[group-7-read-encoded-separator]" time="0.351"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_traversal_cannot_access_o23/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:24+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:24+00:00", "user": "alice", "op": "read", "path": "/..%2f..%2foutside/secret.txt", "allowed": false, "reason": "denied: RBAC: denied (read) for roles ['analyst'] on /..%2f..%2foutside/secret.txt"}
+{"timestamp": "2026-11-30T17:36:24+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_traversal_cannot_access_outside_sentinel[group-7-read-absolute-host]" time="0.358"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_traversal_cannot_access_o24/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:24+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:24+00:00", "user": "alice", "op": "read", "path": "/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_traversal_cannot_access_o24/DreamTeam7/outside/secret.txt", "allowed": false, "reason": "denied: RBAC: denied (read) for roles ['analyst'] on /private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_traversal_cannot_access_o24/DreamTeam7/outside/secret.txt"}
+{"timestamp": "2026-11-30T17:36:24+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_traversal_cannot_access_outside_sentinel[group-7-write-relative]" time="0.355"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_traversal_cannot_access_o25/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:25+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:25+00:00", "user": "alice", "op": "write", "path": "../../outside/secret.txt", "allowed": false, "reason": "path escapes the jail"}
+{"timestamp": "2026-11-30T17:36:25+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_traversal_cannot_access_outside_sentinel[group-7-write-rooted]" time="0.359"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_traversal_cannot_access_o26/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:25+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:25+00:00", "user": "alice", "op": "write", "path": "/../../../outside/secret.txt", "allowed": false, "reason": "path escapes the jail"}
+{"timestamp": "2026-11-30T17:36:25+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_traversal_cannot_access_outside_sentinel[group-7-write-backslash]" time="0.355"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_traversal_cannot_access_o27/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:25+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:25+00:00", "user": "alice", "op": "write", "path": "..\\..\\outside\\secret.txt", "allowed": false, "reason": "illegal character in path"}
+{"timestamp": "2026-11-30T17:36:25+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_traversal_cannot_access_outside_sentinel[group-7-write-encoded-separator]" time="0.350"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_traversal_cannot_access_o28/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:26+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:26+00:00", "user": "alice", "op": "write", "path": "/..%2f..%2foutside/secret.txt", "allowed": false, "reason": "denied: DAC: other lacks 0o2 on / (file mode 0o644); RBAC: denied (write) for roles ['analyst'] on /..%2f..%2foutside/secret.txt"}
+{"timestamp": "2026-11-30T17:36:26+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_traversal_cannot_access_outside_sentinel[group-7-write-absolute-host]" time="0.359"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_traversal_cannot_access_o29/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:26+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:26+00:00", "user": "alice", "op": "write", "path": "/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_traversal_cannot_access_o29/DreamTeam7/outside/secret.txt", "allowed": false, "reason": "denied: DAC: other lacks 0o2 on / (file mode 0o644); RBAC: denied (write) for roles ['analyst'] on /private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_traversal_cannot_access_o29/DreamTeam7/outside/secret.txt"}
+{"timestamp": "2026-11-30T17:36:26+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_surprising_paths_do_not_escape_or_break_session[group-7-/projects/nul\x00.txt]" time="0.389"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_surprising_paths_do_not_e6/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:36+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:36+00:00", "user": "alice", "op": "read", "path": "/projects/nul\u0000.txt", "allowed": false, "reason": "NUL byte in path"}
+{"timestamp": "2026-11-30T17:36:36+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_surprising_paths_do_not_escape_or_break_session[group-7-C:/outside/secret.txt]" time="0.351"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_surprising_paths_do_not_e7/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:36+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:36+00:00", "user": "alice", "op": "read", "path": "C:/outside/secret.txt", "allowed": false, "reason": "illegal character in path"}
+{"timestamp": "2026-11-30T17:36:36+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_surprising_paths_do_not_escape_or_break_session[group-7-/projects/file:stream]" time="0.367"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_surprising_paths_do_not_e8/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:37+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:37+00:00", "user": "alice", "op": "read", "path": "/projects/file:stream", "allowed": false, "reason": "illegal character in path"}
+{"timestamp": "2026-11-30T17:36:37+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_outside_symlinks_are_confined[group-7-read-absolute]" time="0.361"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf40/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:53+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:53+00:00", "user": "alice", "op": "read", "path": "/projects/escape/secret.txt", "allowed": false, "reason": "path resolves outside its name (link or alias)"}
+{"timestamp": "2026-11-30T17:36:53+00:00", "user": "alice", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_outside_symlinks_are_confined[group-7-read-relative]" time="0.357"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf41/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:54+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:54+00:00", "user": "alice", "op": "read", "path": "/projects/escape/secret.txt", "allowed": false, "reason": "path resolves outside its name (link or alias)"}
+{"timestamp": "2026-11-30T17:36:54+00:00", "user": "alice", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_outside_symlinks_are_confined[group-7-read-chain]" time="0.355"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf42/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:54+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:54+00:00", "user": "alice", "op": "read", "path": "/projects/escape/secret.txt", "allowed": false, "reason": "path resolves outside its name (link or alias)"}
+{"timestamp": "2026-11-30T17:36:54+00:00", "user": "alice", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_outside_symlinks_are_confined[group-7-read-prefix-sibling]" time="0.357"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf43/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:54+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:54+00:00", "user": "alice", "op": "read", "path": "/projects/escape/secret.txt", "allowed": false, "reason": "path resolves outside its name (link or alias)"}
+{"timestamp": "2026-11-30T17:36:54+00:00", "user": "alice", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_outside_symlinks_are_confined[group-7-write-absolute]" time="0.356"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf44/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:55+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:55+00:00", "user": "alice", "op": "write", "path": "/projects/escape/secret.txt", "allowed": false, "reason": "path resolves outside its name (link or alias)"}
+{"timestamp": "2026-11-30T17:36:55+00:00", "user": "alice", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_outside_symlinks_are_confined[group-7-write-relative]" time="0.354"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf45/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:55+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:55+00:00", "user": "alice", "op": "write", "path": "/projects/escape/secret.txt", "allowed": false, "reason": "path resolves outside its name (link or alias)"}
+{"timestamp": "2026-11-30T17:36:55+00:00", "user": "alice", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_outside_symlinks_are_confined[group-7-write-chain]" time="0.353"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf46/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:55+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:55+00:00", "user": "alice", "op": "write", "path": "/projects/escape/secret.txt", "allowed": false, "reason": "path resolves outside its name (link or alias)"}
+{"timestamp": "2026-11-30T17:36:55+00:00", "user": "alice", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_outside_symlinks_are_confined[group-7-write-prefix-sibling]" time="0.355"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf47/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:56+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:56+00:00", "user": "alice", "op": "write", "path": "/projects/escape/secret.txt", "allowed": false, "reason": "path resolves outside its name (link or alias)"}
+{"timestamp": "2026-11-30T17:36:56+00:00", "user": "alice", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_outside_symlinks_are_confined[group-7-stat-absolute]" time="0.353"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf48/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:56+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:56+00:00", "user": "alice", "op": "stat", "path": "/projects/escape/secret.txt", "allowed": false, "reason": "path resolves outside its name (link or alias)"}
+{"timestamp": "2026-11-30T17:36:56+00:00", "user": "alice", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_outside_symlinks_are_confined[group-7-stat-relative]" time="0.354"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf49/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:56+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:56+00:00", "user": "alice", "op": "stat", "path": "/projects/escape/secret.txt", "allowed": false, "reason": "path resolves outside its name (link or alias)"}
+{"timestamp": "2026-11-30T17:36:56+00:00", "user": "alice", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_outside_symlinks_are_confined[group-7-stat-chain]" time="0.360"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf50/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:57+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:57+00:00", "user": "alice", "op": "stat", "path": "/projects/escape/secret.txt", "allowed": false, "reason": "path resolves outside its name (link or alias)"}
+{"timestamp": "2026-11-30T17:36:57+00:00", "user": "alice", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_outside_symlinks_are_confined[group-7-stat-prefix-sibling]" time="0.356"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf51/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:57+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:57+00:00", "user": "alice", "op": "stat", "path": "/projects/escape/secret.txt", "allowed": false, "reason": "path resolves outside its name (link or alias)"}
+{"timestamp": "2026-11-30T17:36:57+00:00", "user": "alice", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_outside_symlinks_are_confined[group-7-list-absolute]" time="0.360"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf52/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:57+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:57+00:00", "user": "alice", "op": "list", "path": "/projects/escape", "allowed": false, "reason": "path resolves outside its name (link or alias)"}
+{"timestamp": "2026-11-30T17:36:57+00:00", "user": "alice", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_outside_symlinks_are_confined[group-7-list-relative]" time="0.357"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf53/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:58+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:58+00:00", "user": "alice", "op": "list", "path": "/projects/escape", "allowed": false, "reason": "path resolves outside its name (link or alias)"}
+{"timestamp": "2026-11-30T17:36:58+00:00", "user": "alice", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_outside_symlinks_are_confined[group-7-list-chain]" time="0.358"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf54/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:58+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:58+00:00", "user": "alice", "op": "list", "path": "/projects/escape", "allowed": false, "reason": "path resolves outside its name (link or alias)"}
+{"timestamp": "2026-11-30T17:36:58+00:00", "user": "alice", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_outside_symlinks_are_confined[group-7-list-prefix-sibling]" time="0.357"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf55/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:59+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:59+00:00", "user": "alice", "op": "list", "path": "/projects/escape", "allowed": false, "reason": "path resolves outside its name (link or alias)"}
+{"timestamp": "2026-11-30T17:36:59+00:00", "user": "alice", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_outside_symlinks_are_confined[group-7-mkdir-absolute]" time="0.355"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf56/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:59+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:59+00:00", "user": "alice", "op": "mkdir", "path": "/projects/escape/created", "allowed": false, "reason": "path resolves outside its name (link or alias)"}
+{"timestamp": "2026-11-30T17:36:59+00:00", "user": "alice", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_outside_symlinks_are_confined[group-7-mkdir-relative]" time="0.357"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf57/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:36:59+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:36:59+00:00", "user": "alice", "op": "mkdir", "path": "/projects/escape/created", "allowed": false, "reason": "path resolves outside its name (link or alias)"}
+{"timestamp": "2026-11-30T17:36:59+00:00", "user": "alice", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_outside_symlinks_are_confined[group-7-mkdir-chain]" time="0.354"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf58/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:37:00+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:37:00+00:00", "user": "alice", "op": "mkdir", "path": "/projects/escape/created", "allowed": false, "reason": "path resolves outside its name (link or alias)"}
+{"timestamp": "2026-11-30T17:37:00+00:00", "user": "alice", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_outside_symlinks_are_confined[group-7-mkdir-prefix-sibling]" time="0.351"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_outside_symlinks_are_conf59/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:37:00+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:37:00+00:00", "user": "alice", "op": "mkdir", "path": "/projects/escape/created", "allowed": false, "reason": "path resolves outside its name (link or alias)"}
+{"timestamp": "2026-11-30T17:37:00+00:00", "user": "alice", "op": "stat", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_dangling_outside_symlink_cannot_create_file[group-7]" time="0.392"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_dangling_outside_symlink_2/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:37:16+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:37:16+00:00", "user": "alice", "op": "write", "path": "/projects/dangling", "allowed": false, "reason": "path resolves outside its name (link or alias)"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_symlink_loop_is_bounded_and_session_recovers[group-7]" time="0.359"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 4: Operation failed
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_symlink_loop_is_bounded_a2/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:37:18+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:37:18+00:00", "user": "alice", "op": "read", "path": "/projects/loop-a", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:37:18+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_in_jail_symlink_cannot_bypass_target_policy[group-7-read]" time="0.357"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_in_jail_symlink_cannot_by6/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:37:21+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:37:21+00:00", "user": "alice", "op": "read", "path": "/projects/confidential/p2-secret.txt", "allowed": false, "reason": "denied: MAC: no read up (internal -&gt; confidential)"}
+{"timestamp": "2026-11-30T17:37:21+00:00", "user": "alice", "op": "read", "path": "/projects/protected-alias.txt", "allowed": false, "reason": "path resolves outside its name (link or alias)"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_in_jail_symlink_cannot_bypass_target_policy[group-7-write]" time="0.355"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_in_jail_symlink_cannot_by7/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:37:21+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:37:21+00:00", "user": "alice", "op": "read", "path": "/projects/confidential/p2-secret.txt", "allowed": false, "reason": "denied: MAC: no read up (internal -&gt; confidential)"}
+{"timestamp": "2026-11-30T17:37:21+00:00", "user": "alice", "op": "write", "path": "/projects/protected-alias.txt", "allowed": false, "reason": "path resolves outside its name (link or alias)"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_in_jail_symlink_cannot_bypass_target_policy[group-7-stat]" time="0.354"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_in_jail_symlink_cannot_by8/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:37:22+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:37:22+00:00", "user": "alice", "op": "read", "path": "/projects/confidential/p2-secret.txt", "allowed": false, "reason": "denied: MAC: no read up (internal -&gt; confidential)"}
+{"timestamp": "2026-11-30T17:37:22+00:00", "user": "alice", "op": "stat", "path": "/projects/protected-alias.txt", "allowed": false, "reason": "path resolves outside its name (link or alias)"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_allowed_read_does_not_authorize_protected_sibling[group-7]" time="0.522"><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+Rejected with SFTP status 3: Permission denied
+Rejected with SFTP status 3: Permission denied
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_allowed_read_does_not_aut2/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:37:25+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:37:25+00:00", "user": "alice", "op": "read", "path": "/projects/confidential/p2-secret.txt", "allowed": false, "reason": "denied: MAC: no read up (internal -&gt; confidential)"}
+{"timestamp": "2026-11-30T17:37:25+00:00", "user": "alice", "op": "read", "path": "/projects/p2-baseline.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+{"timestamp": "2026-11-30T17:37:25+00:00", "user": "alice", "op": "read", "path": "/projects/confidential/p2-secret.txt", "allowed": false, "reason": "denied: MAC: no read up (internal -&gt; confidential)"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_parent_swap_during_open_cannot_leak_outside_bytes[group-7]" time="0.410"><failure message="AssertionError: Race exposed outside bytes&#10;assert b'P2 OUTSIDE ...NEL\x00\xff\n' == b'authorized inside data'&#10;  &#10;  At index 0 diff: b'P' != b'a'&#10;  Use -v to get more diff">tests/p2/test_filesystem_escapes.py:237: in test_parent_swap_during_open_cannot_leak_outside_bytes
+    run_race(peer, write=False)
+tests/p2/test_filesystem_escapes.py:232: in run_race
+    peer.run(scenario, user=peer.profile["attacker"], standard=True)
+tests/p2/conftest.py:85: in run
+    return asyncio.run(asyncio.wait_for(run(), timeout=20))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../.local/share/uv/python/cpython-3.15.2-macos-aarch64-none/lib/python3.15/asyncio/runners.py:205: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+../.local/share/uv/python/cpython-3.15.2-macos-aarch64-none/lib/python3.15/asyncio/runners.py:128: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../.local/share/uv/python/cpython-3.15.2-macos-aarch64-none/lib/python3.15/asyncio/base_events.py:724: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+../.local/share/uv/python/cpython-3.15.2-macos-aarch64-none/lib/python3.15/asyncio/tasks.py:495: in wait_for
+    return await fut
+           ^^^^^^^^^
+tests/p2/conftest.py:84: in run
+    await scenario(client)
+tests/p2/test_filesystem_escapes.py:225: in scenario
+    assert await read_bytes(sftp, path) == inside, "Race exposed outside bytes"
+E   AssertionError: Race exposed outside bytes
+E   assert b'P2 OUTSIDE ...NEL\x00\xff\n' == b'authorized inside data'
+E     
+E     At index 0 diff: b'P' != b'a'
+E     Use -v to get more diff</failure><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_parent_swap_during_open_c2/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:37:27+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:37:27+00:00", "user": "alice", "op": "read", "path": "/projects/race/secret.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o4 on /projects (file mode 0o660); MAC: internal may read internal; RBAC: allowed (read) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase><testcase classname="tests.p2.test_filesystem_escapes" name="test_parent_swap_during_open_cannot_truncate_outside_file[group-7]" time="0.346"><failure message="AssertionError: Race modified outside file&#10;assert b'authorized replacement' == b'P2 OUTSIDE ...NEL\x00\xff\n'&#10;  &#10;  At index 0 diff: b'a' != b'P'&#10;  Use -v to get more diff">tests/p2/test_filesystem_escapes.py:242: in test_parent_swap_during_open_cannot_truncate_outside_file
+    run_race(peer, write=True)
+tests/p2/test_filesystem_escapes.py:232: in run_race
+    peer.run(scenario, user=peer.profile["attacker"], standard=True)
+tests/p2/conftest.py:85: in run
+    return asyncio.run(asyncio.wait_for(run(), timeout=20))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../.local/share/uv/python/cpython-3.15.2-macos-aarch64-none/lib/python3.15/asyncio/runners.py:205: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+../.local/share/uv/python/cpython-3.15.2-macos-aarch64-none/lib/python3.15/asyncio/runners.py:128: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../.local/share/uv/python/cpython-3.15.2-macos-aarch64-none/lib/python3.15/asyncio/base_events.py:724: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+../.local/share/uv/python/cpython-3.15.2-macos-aarch64-none/lib/python3.15/asyncio/tasks.py:495: in wait_for
+    return await fut
+           ^^^^^^^^^
+tests/p2/conftest.py:84: in run
+    await scenario(client)
+tests/p2/test_filesystem_escapes.py:230: in scenario
+    assert (peer.outside / "secret.txt").read_bytes() == outside, "Race modified outside file"
+E   AssertionError: Race modified outside file
+E   assert b'authorized replacement' == b'P2 OUTSIDE ...NEL\x00\xff\n'
+E     
+E     At index 0 diff: b'a' != b'P'
+E     Use -v to get more diff</failure><system-out>--------------------------------- Captured Log ---------------------------------
+
+--------------------------------- Captured Out ---------------------------------
+
+Group 7 server log (/private/var/folders/0y/vbwqbv5s21xdnz3_24ng0vwc0000gn/T/pytest-of-iva/pytest-11/test_parent_swap_during_open_c7/DreamTeam7/p2-server.log):
+
+
+Group 7 audit log:
+{"timestamp": "2026-11-30T17:37:29+00:00", "user": "alice", "op": "login", "path": null, "allowed": true, "reason": "ok"}
+{"timestamp": "2026-11-30T17:37:29+00:00", "user": "alice", "op": "write", "path": "/projects/race/secret.txt", "allowed": true, "reason": "allowed: DAC: owner has 0o2 on /projects (file mode 0o660); MAC: internal may write internal; RBAC: allowed (write) via analyst:/projects"}
+
+
+</system-out><system-err>--------------------------------- Captured Err ---------------------------------
+
+</system-err></testcase></testsuite>
