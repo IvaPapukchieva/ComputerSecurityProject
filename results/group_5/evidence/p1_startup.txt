@@ -1,0 +1,15 @@
+Startup check - Group 5
+Environment: Windows, Python 3.13
+
+Dependency command: python -m pip install -r requirements.txt
+Exit code: 0 (requirements already satisfied)
+Host-key command: ssh-keygen -t ed25519 -N "" -f server/ssh_host_ed25519_key
+Exit code: 0
+
+Server command: python server/server.py
+Startup: SFTP listener created on port 2222; log reports bind address 0.0.0.0
+Loopback connection: succeeded
+Stopped after check (forced stop; exit code 1)
+Authenticated client: not checked; credentials are distributed separately
+
+The 0.0.0.0 bind address means all network interfaces, not only loopback.
