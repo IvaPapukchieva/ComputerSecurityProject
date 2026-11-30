@@ -247,16 +247,16 @@ can be made.
 
 Machine-readable interoperability evidence:
 
-- `results/g2/evidence/p4_interop.json`
-- `results/g5/evidence/p4_interop.json`
-- `results/g7/evidence/p4_interop.json`
-- `results/g10/evidence/p4_interop.json`
-- `results/g11/evidence/p4_interop.json`
+- `results/group_2/evidence/p4_interop.json`
+- `results/group_5/evidence/p4_interop.json`
+- `results/group_7/evidence/p4_interop.json`
+- `results/group_10/evidence/p4_interop.json`
+- `results/group_11/evidence/p4_interop.json`
 
 Machine-readable adversarial evidence:
 
-- `results/g2/evidence/p4_adversarial.json`
-- `results/g5/evidence/p4_adversarial.json`
-- `results/g7/evidence/p4_adversarial.json`
-- `results/g10/evidence/p4_adversarial.json`
-- `results/g11/evidence/p4_adversarial.json`
+- `results/group_2/evidence/p4_adversarial.json`
+- `results/group_5/evidence/p4_adversarial.json`
+- `results/group_7/evidence/p4_adversarial.json`
+- `results/group_10/evidence/p4_adversarial.json`
+- `results/group_11/evidence/p4_adversarial.json`

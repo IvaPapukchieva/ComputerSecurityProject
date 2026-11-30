@@ -9,16 +9,17 @@ import asyncio
 import json
 import sys
 from pathlib import Path
+from typing import Any
 
 import asyncssh
 
 
 ROOT = Path(__file__).resolve().parents[2]
-CONFIG = json.loads((Path(__file__).resolve().parent / "groups.json").read_text())
+CONFIG: dict[str, Any] = json.loads((Path(__file__).resolve().parent / "groups.json").read_text())
 
 
-async def test_peer_server(cfg):
-    result = {"server_with_asyncssh": "unknown", "operations": {}}
+async def test_peer_server(cfg: dict[str, Any]) -> dict[str, Any]:
+    result: dict[str, Any] = {"server_with_asyncssh": "unknown", "operations": {}}
     user = next(iter(cfg["creds"]))
     password = cfg["creds"][user]
     try:
@@ -46,7 +47,7 @@ async def test_peer_server(cfg):
     return result
 
 
-async def test_against_standard_server(cfg):
+async def test_against_standard_server(cfg: dict[str, Any]) -> dict[str, Any]:
     """Use a real standard-compatible asyncssh client as the control server interface."""
     target = cfg["standard_test"]
     try:
@@ -67,7 +68,7 @@ async def test_against_standard_server(cfg):
         }
 
 
-async def main():
+async def main() -> None:
     if len(sys.argv) < 2:
         raise SystemExit("usage: python tests/p4/p4_interop.py <g2|g5|g7|g10|g11>")
     group = sys.argv[1]
@@ -80,7 +81,7 @@ async def main():
         "peer_server": await test_peer_server(cfg),
         "standard_server_control": await test_against_standard_server(cfg),
     }
-    evidence = ROOT / "results" / group / "evidence"
+    evidence = ROOT / "results" / f"group_{group[1:]}" / "evidence"
     evidence.mkdir(parents=True, exist_ok=True)
     out = evidence / "p4_interop.json"
     out.write_text(json.dumps(report, indent=2), encoding="utf-8")

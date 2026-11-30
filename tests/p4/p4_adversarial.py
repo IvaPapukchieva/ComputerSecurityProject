@@ -9,14 +9,14 @@ import asyncio
 import json
 import struct
 import sys
-import traceback
 from pathlib import Path
+from typing import Any
 
 import asyncssh
 
 
 ROOT = Path(__file__).resolve().parents[2]
-CONFIG = json.loads((Path(__file__).resolve().parent / "groups.json").read_text())
+CONFIG: dict[str, Any] = json.loads((Path(__file__).resolve().parent / "groups.json").read_text())
 
 SSH_FXP_INIT = 1
 SSH_FXP_OPEN = 3
@@ -32,26 +32,26 @@ SSH_FX_EOF = 1
 SSH_FX_BAD_MESSAGE = 5
 
 
-def u32(value):
+def u32(value: int) -> bytes:
     return struct.pack(">I", value & 0xffffffff)
 
 
-def u64(value):
+def u64(value: int) -> bytes:
     return struct.pack(">Q", value & 0xffffffffffffffff)
 
 
-def pstr(value):
+def pstr(value: str | bytes) -> bytes:
     if isinstance(value, str):
         value = value.encode("utf-8")
     return u32(len(value)) + value
 
 
-def packet(ptype, payload=b""):
+def packet(ptype: int, payload: bytes = b"") -> bytes:
     body = bytes([ptype]) + payload
     return u32(len(body)) + body
 
 
-async def recv_packet(reader, timeout=2):
+async def recv_packet(reader: Any, timeout: float = 2) -> dict[str, Any]:
     try:
         source = getattr(reader, "_raw_reader", getattr(reader, "_reader", reader))
         length_bytes = await asyncio.wait_for(source.readexactly(4), timeout)
@@ -64,7 +64,7 @@ async def recv_packet(reader, timeout=2):
         return {"length": None, "packet": None, "error": f"{type(exc).__name__}: {exc}"}
 
 
-async def open_channel(cfg):
+async def open_channel(cfg: dict[str, Any]) -> tuple[asyncssh.SSHClientConnection, Any, Any]:
     user = next(iter(cfg["creds"]))
     password = cfg["creds"][user]
     conn = await asyncssh.connect(
@@ -72,29 +72,30 @@ async def open_channel(cfg):
         known_hosts=None, preferred_auth="password",
     )
     sftp = await conn.start_sftp_client(sftp_version=3)
-    handler = sftp._handler
+    handler: Any = sftp._handler
     handler._raw_writer = handler._writer
     handler._raw_reader = handler._reader
     return conn, sftp, handler
 
 
-async def initialize(proc):
+async def initialize(proc: Any) -> dict[str, Any]:
     proc._raw_writer.write(packet(SSH_FXP_INIT, u32(3)))
     return await recv_packet(proc)
 
 
-async def send_request(proc, ptype, payload, request_id):
+async def send_request(proc: Any, ptype: int, payload: bytes, request_id: int) -> dict[str, Any]:
     proc._raw_writer.write(packet(ptype, u32(request_id) + payload))
     return await recv_packet(proc)
 
 
-async def probe_handle_reuse(cfg):
-    conn = proc = None
+async def probe_handle_reuse(cfg: dict[str, Any]) -> dict[str, Any]:
+    conn: asyncssh.SSHClientConnection | None = None
+    proc: Any = None
     try:
         conn, sftp, proc = await open_channel(cfg)
 
         open_reply = await send_request(proc, SSH_FXP_OPEN, pstr("/") + u32(1) + u32(0), 200)
-        handle = None
+        handle: bytes | None = None
         if open_reply["packet"] and open_reply["packet"][0] == 102:
             body = open_reply["packet"][1:]
             length = struct.unpack(">I", body[:4])[0]
@@ -118,15 +119,16 @@ async def probe_handle_reuse(cfg):
             "close": summarize(close_reply),
         }
     except Exception as exc:
-        return {"error": f"{type(exc).__name__}: {exc}", "traceback": traceback.format_exc()}
+        return {"error": f"{type(exc).__name__}: {exc}"}
     finally:
         if conn:
             conn.close()
             await conn.wait_closed()
 
 
-async def probe_malformed(cfg):
-    conn = proc = None
+async def probe_malformed(cfg: dict[str, Any]) -> dict[str, Any]:
+    conn: asyncssh.SSHClientConnection | None = None
+    proc: Any = None
     try:
         conn, sftp, proc = await open_channel(cfg)
         tests = {}
@@ -167,7 +169,7 @@ async def probe_malformed(cfg):
             await conn.wait_closed()
 
 
-def summarize(reply):
+def summarize(reply: dict[str, Any]) -> dict[str, Any]:
     packet_bytes = reply.get("packet")
     if packet_bytes is None:
         return {
@@ -180,7 +182,7 @@ def summarize(reply):
     }
 
 
-async def main():
+async def main() -> None:
     if len(sys.argv) < 2:
         raise SystemExit("usage: python tests/p4/p4_adversarial.py <g2|g5|g7|g10|g11>")
     group = sys.argv[1]
@@ -192,7 +194,7 @@ async def main():
         "malformed_inputs": await probe_malformed(CONFIG[group]),
         "handle_abuse": await probe_handle_reuse(CONFIG[group]),
     }
-    evidence = ROOT / "results" / group / "evidence"
+    evidence = ROOT / "results" / f"group_{group[1:]}" / "evidence"
     evidence.mkdir(parents=True, exist_ok=True)
     out = evidence / "p4_adversarial.json"
     out.write_text(json.dumps(report, indent=2), encoding="utf-8")
