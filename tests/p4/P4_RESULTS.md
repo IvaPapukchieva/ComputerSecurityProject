@@ -46,3 +46,8 @@ provide machine-readable observations.
 - `results/g10/evidence/p4_adversarial.json`
 - `results/g11/evidence/p4_interop.json`
 - `results/g11/evidence/p4_adversarial.json`
+
+## Formal report
+
+The PDF-aligned Phase 2 write-up is in
+`tests/p4/P4_WRITEUP.md`.

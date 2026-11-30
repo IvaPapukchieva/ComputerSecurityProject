@@ -13,6 +13,8 @@ python tests/p4/p4_adversarial.py g10
 Run for all five assigned groups by changing `g10` to each configured group ID.
 JSON evidence is written to `results/<group>/evidence/p4_*.json`.
 
+The formal Phase 2-aligned report is in `P4_WRITEUP.md`.
+
 ## What the probes cover
 
 - Standard-library SFTP interoperability against the peer server.
