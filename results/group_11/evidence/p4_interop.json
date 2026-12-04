@@ -13,11 +13,31 @@
       },
       "stat": {
         "status": "worked",
-        "result": "type: directory, size: 0, permissions: 40777, atime: Sun Nov 29 16:04:30 2026, mtime: Sun Nov 29 15:58:58 2026"
+        "result": "type: directory, size: 0, permissions: 40777, atime: Wed Dec  2 17:15:56 2026, mtime: Wed Dec  2 17:15:55 2026"
       }
     }
   },
+  "openssh_to_peer_server": {
+    "status": "worked",
+    "roundtrip_bytes_ok": true,
+    "clean_exit": true,
+    "timed_out": false,
+    "returncode": 0,
+    "output_excerpt": "Connected to 127.0.0.1.\nsftp> pwd\nRemote working directory: /\nsftp> ls /admin\n/admin/p2-secret.txt      \nsftp> mkdir /admin/p4_openssh_probe\nsftp> put upload.bin /admin/p4_openssh_probe/payload.bin\nUploading upload.bin to /admin/p4_openssh_probe/payload.bin\nsftp> ls -l /admin/p4_openssh_probe\npayload.bin\nsftp> get /admin/p4_openssh_probe/payload.bin download.bin\nFetching /admin/p4_openssh_probe/payload.bin to download.bin\nsftp> quit\n"
+  },
+  "peer_client_to_standard_server": {
+    "status": "worked",
+    "control_port": 52177,
+    "returncode": 0,
+    "upload_bytes_ok": true,
+    "download_bytes_ok": true,
+    "ls_listed": true,
+    "stat_size_ok": true,
+    "stdout_excerpt": "Connected (SFTP version 3). Type 'help'.\nsftp> /\nsftp> sftp> uploaded 70000 bytes -> /cli_interop/payload.bin\nsftp> drwxrwxrwx          0 2026-12-02 17:15 .\ndrwxrwxrwx          0 2026-12-02 17:15 ..\n-rw-rw-rw-      70000 2026-12-02 17:15 payload.bin\nsftp>   File: /cli_interop/payload.bin\n  Type: file\n  Size: 70000\n  Mode: -rw-rw-rw- (0666)\n   Uid: 0   Gid: 0\nModify: 2026-12-02 17:15\nsftp> downloaded 70000 bytes -> download.bin\nsftp> ",
+    "stderr_excerpt": "Password for alice: "
+  },
   "standard_server_control": {
-    "standard_server_control": "failed: SFTPPermissionDenied: permission denied"
+    "status": "worked",
+    "note": "Ephemeral asyncssh.SFTPServer chroot control server (port 0) tested via peer client/client.py CLI"
   }
 }

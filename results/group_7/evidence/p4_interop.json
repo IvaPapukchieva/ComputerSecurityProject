@@ -17,14 +17,27 @@
       }
     }
   },
+  "openssh_to_peer_server": {
+    "status": "worked",
+    "roundtrip_bytes_ok": true,
+    "clean_exit": true,
+    "timed_out": false,
+    "returncode": 0,
+    "output_excerpt": "Connected to 127.0.0.1.\nsftp> pwd\nRemote working directory: /\nsftp> ls /projects\n/projects/confidential    /projects/plan.txt        \nsftp> mkdir /projects/p4_openssh_probe\nsftp> put upload.bin /projects/p4_openssh_probe/payload.bin\nUploading upload.bin to /projects/p4_openssh_probe/payload.bin\nsftp> ls -l /projects/p4_openssh_probe\n-rw-rw-rw-    1 0        0           65536 Dec 02 17:15 payload.bin\nsftp> get /projects/p4_openssh_probe/payload.bin download.bin\nFetching /projects/p4_openssh_probe/payload.bin to download.bin\nsftp> quit\n"
+  },
+  "peer_client_to_standard_server": {
+    "status": "worked",
+    "control_port": 52155,
+    "returncode": 0,
+    "upload_bytes_ok": true,
+    "download_bytes_ok": true,
+    "ls_listed": true,
+    "stat_size_ok": true,
+    "stdout_excerpt": "Connected to 127.0.0.1.\nsftp> pwd\n/\nsftp> mkdir /cli_interop\nsftp> put upload.bin /cli_interop/payload.bin\nupload.bin -> /cli_interop/payload.bin (70000 bytes)\nsftp> ls /cli_interop\n.\n..\npayload.bin\nsftp> stat /cli_interop/payload.bin\n  File: /cli_interop/payload.bin\n  Type: regular file\n  Mode: -rw-rw-rw- (0o666)\n  Size: 70000\n  Uid: 0  Gid: 0\nModify: 2026-12-02 17:15:52\nAccess: 2026-12-02 17:15:52\nsftp> get /cli_interop/payload.bin download.bin\n/cli_interop/payload.bin -> download.bin (70000 bytes)\nsftp> quit\n",
+    "stderr_excerpt": "alice@127.0.0.1's password: "
+  },
   "standard_server_control": {
-    "standard_server_control": "worked",
-    "root": "/",
-    "listing": [
-      ".gitkeep",
-      "admin",
-      "projects",
-      "public"
-    ]
+    "status": "worked",
+    "note": "Ephemeral asyncssh.SFTPServer chroot control server (port 0) tested via peer client/client.py CLI"
   }
 }

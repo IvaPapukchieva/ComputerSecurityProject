@@ -1,32 +1,37 @@
 {
   "g2": {
+    "self_hosted": true,
     "host": "127.0.0.1",
-    "port": 2222,
-    "creds": {"alice": "alice-Prof-2026!", "bob": "bob-TA-2026!", "eve": "eve-Student-2026!"},
-    "standard_test": {"host": "127.0.0.1", "port": 2222, "username": "eve", "password": "eve-Student-2026!"}
+    "default_cli_port": 2222,
+    "users": ["alice", "bob", "eve"],
+    "standard_test": {"host": "127.0.0.1", "port": 0, "ephemeral": true, "username": "alice", "password": "p2-disposable-test-password"}
   },
   "g5": {
+    "self_hosted": true,
     "host": "127.0.0.1",
-    "port": 2222,
-    "creds": {"alice": "p3testpw", "bob": "p3testpw", "eve": "p3testpw"},
-    "standard_test": {"host": "127.0.0.1", "port": 2222, "username": "bob", "password": "p3testpw"}
+    "default_cli_port": 2222,
+    "users": ["alice", "bob", "eve"],
+    "standard_test": {"host": "127.0.0.1", "port": 0, "ephemeral": true, "username": "alice", "password": "p2-disposable-test-password"}
   },
   "g7": {
+    "self_hosted": true,
     "host": "127.0.0.1",
-    "port": 2222,
-    "creds": {"alice": "p3testpw", "bob": "p3testpw", "eve": "p3testpw"},
-    "standard_test": {"host": "127.0.0.1", "port": 2222, "username": "bob", "password": "p3testpw"}
+    "default_cli_port": 2222,
+    "users": ["alice", "bob", "eve"],
+    "standard_test": {"host": "127.0.0.1", "port": 0, "ephemeral": true, "username": "alice", "password": "p2-disposable-test-password"}
   },
   "g10": {
+    "self_hosted": true,
     "host": "127.0.0.1",
-    "port": 2222,
-    "creds": {"alice": "p3testpw", "bob": "p3testpw", "eve": "p3testpw"},
-    "standard_test": {"host": "127.0.0.1", "port": 2222, "username": "bob", "password": "p3testpw"}
+    "default_cli_port": 2222,
+    "users": ["alice", "bob", "carol", "eve"],
+    "standard_test": {"host": "127.0.0.1", "port": 0, "ephemeral": true, "username": "alice", "password": "p2-disposable-test-password"}
   },
   "g11": {
+    "self_hosted": true,
     "host": "127.0.0.1",
-    "port": 2222,
-    "creds": {"alice": "p3testpw", "bob": "p3testpw", "eve": "p3testpw"},
-    "standard_test": {"host": "127.0.0.1", "port": 2222, "username": "bob", "password": "p3testpw"}
+    "default_cli_port": 2222,
+    "users": ["alice", "bob", "eve"],
+    "standard_test": {"host": "127.0.0.1", "port": 0, "ephemeral": true, "username": "alice", "password": "p2-disposable-test-password"}
   }
 }

@@ -9,20 +9,35 @@
       },
       "list": {
         "status": "worked",
-        "result": "['admin', 'public']"
+        "result": "['projects', 'public']"
       },
       "stat": {
         "status": "worked",
-        "result": "type: directory, size: 0, permissions: 40755, atime: Sun Nov 29 15:50:07 2026, mtime: Sun Nov 29 15:49:47 2026"
+        "result": "type: directory, size: 0, permissions: 40755, atime: Wed Dec  2 17:15:36 2026, mtime: Wed Dec  2 17:15:35 2026"
       }
     }
   },
+  "openssh_to_peer_server": {
+    "status": "partial_hang_on_eof",
+    "roundtrip_bytes_ok": true,
+    "clean_exit": false,
+    "timed_out": true,
+    "returncode": null,
+    "output_excerpt": "Connected to 127.0.0.1.\n"
+  },
+  "peer_client_to_standard_server": {
+    "status": "worked",
+    "control_port": 52144,
+    "returncode": 0,
+    "upload_bytes_ok": true,
+    "download_bytes_ok": true,
+    "ls_listed": true,
+    "stat_size_ok": true,
+    "stdout_excerpt": "Connecting to alice@127.0.0.1:52144...\nConnected to SFTP subsystem (version 3).\nSFTP interactive session started. Type 'help' or 'quit'.\nsftp> /\nsftp> Created directory: /cli_interop\nsftp> Uploaded: upload.bin -> /cli_interop/payload.bin\nsftp> .\n..\npayload.bin\nsftp> Size: 70000 | Mode: 0o100666 | Modified: 2026-12-02T16:15:50+00:00\nsftp> Downloaded: /cli_interop/payload.bin\nsftp> ",
+    "stderr_excerpt": "Password for alice@127.0.0.1: "
+  },
   "standard_server_control": {
-    "standard_server_control": "worked",
-    "root": "/",
-    "listing": [
-      "projects",
-      "public"
-    ]
+    "status": "worked",
+    "note": "Ephemeral asyncssh.SFTPServer chroot control server (port 0) tested via peer client/client.py CLI"
   }
 }

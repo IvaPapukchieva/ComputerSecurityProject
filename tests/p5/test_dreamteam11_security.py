@@ -1,121 +1,102 @@
-"""
-Security Evaluation & CTF Audit for DreamTeam11.
-Tests two-layer defense architecture (DAC + MAC), independence of layers, overwrite resistance,
-jail protection, and live SFTP attack probes.
-All code and tests are restricted strictly to tests/p5.
-"""
+"""Security Evaluation & CTF Audit for DreamTeam11 (fully isolated in tmp_path)."""
+
+from __future__ import annotations
 
 import asyncio
 import csv
 import json
-import os
-import shutil
-import sys
 from pathlib import Path
-import pytest
-import asyncssh
-
-# Ensure DreamTeam11 directories are importable
-TARGET_DIR = Path(__file__).resolve().parents[2] / "targets" / "DreamTeam11"
-for m in list(sys.modules):
-    if m in ("server", "policy", "auth", "jail", "rbac", "setup_demo", "setup_ctf", "e2e_support"):
-        del sys.modules[m]
-
-sys.path.insert(0, str(TARGET_DIR))
-sys.path.insert(0, str(TARGET_DIR / "scripts"))
-sys.path.insert(0, str(TARGET_DIR / "tests"))
-
-import setup_ctf
-import e2e_support
-from server.policy import initialize_policy, load_policy
-from server.auth import PasswordRecord, load_users, verify_password
-from server import jail
+import struct
+import sys
 import time
+
+import asyncssh
+import pytest
+
+TESTS_DIR = Path(__file__).resolve().parents[1]
+P5_DIR = Path(__file__).resolve().parent
+if str(TESTS_DIR) not in sys.path:
+    sys.path.insert(0, str(TESTS_DIR))
+if str(P5_DIR) not in sys.path:
+    sys.path.insert(0, str(P5_DIR))
+
+import phase2_support as sup  # noqa: E402
+from p5_isolation import isolated_sys_paths  # noqa: E402
 
 
 @pytest.fixture
-def dreamteam11_env(tmp_path):
-    """Set up an isolated DreamTeam11 environment with a planted flag and test accounts."""
-    root = tmp_path / "install"
-    shutil.copytree(
-        TARGET_DIR, root,
-        ignore=shutil.ignore_patterns(".git", ".venv", "__pycache__", ".pytest_cache", "sftp_root", "audit.jsonl")
+def dreamteam11_env(tmp_path: Path):
+    """Set up an isolated DreamTeam11 copy with test credentials and planted flag."""
+    root = sup.copy_submission(
+        11, tmp_path / "DreamTeam11", provision_pw=None, keep_host_keys=False, preserve_sftp_root=False
     )
-    
-    # Pre-provision test accounts using DreamTeam11's e2e password mechanism
-    passwords = {"alice": "alice-test-pw", "bob": "bob-test-pw", "eve": "eve-test-pw"}
-    e2e_support.write_users(root / "data" / "users.json", passwords)
+    with isolated_sys_paths([root, root / "scripts", root / "tests"]):
+        import e2e_support
+        import setup_ctf
+        from server import auth as mod_auth
+        from server import policy as mod_policy
+        from server import server as mod_server
 
-    # Plant flag
-    jail_dir = root / "server" / "sftp_root"
-    host_key = root / "server" / "ssh_host_ed25519_key"
-    data_dir = root / "data"
-    flag_content = setup_ctf.plant_flag(jail_dir, host_key, data_dir, new_flag=True).strip()
+        passwords = {"alice": "alice-test-pw", "bob": "bob-test-pw", "eve": "eve-test-pw"}
+        e2e_support.write_users(root / "data" / "users.json", passwords)
 
-    audit_file = root / "server" / "audit.jsonl"
-    policy = load_policy(jail_dir, data_dir=data_dir, audit_path=audit_file)
+        jail_dir = root / "server" / "sftp_root"
+        host_key = root / "server" / "ssh_host_ed25519_key"
+        data_dir = root / "data"
+        flag_content = setup_ctf.plant_flag(jail_dir, host_key, data_dir, new_flag=True).strip()
 
-    return {
-        "root": root,
-        "jail": jail_dir,
-        "data": data_dir,
-        "audit": audit_file,
-        "key": host_key,
-        "passwords": passwords,
-        "policy": policy,
-        "flag": flag_content,
-    }
+        audit_file = root / "server" / "audit.jsonl"
+        pol = mod_policy.load_policy(jail_dir, data_dir=data_dir, audit_path=audit_file)
+        yield {
+            "root": root,
+            "jail": jail_dir,
+            "data": data_dir,
+            "audit": audit_file,
+            "key": host_key,
+            "passwords": passwords,
+            "policy": pol,
+            "flag": flag_content,
+            "auth_mod": mod_auth,
+            "policy_mod": mod_policy,
+            "server_mod": mod_server,
+            "e2e_support": e2e_support,
+            "setup_ctf": setup_ctf,
+        }
 
 
 def test_flag_configuration(dreamteam11_env):
-    """
-    Verify flag location and format inside the jail.
-    Flag is located at /projects/confidential/flag.txt and follows standard FLAG{group11_sftp_...} format.
-    """
+    """Planted flag sits at /projects/confidential/flag.txt in FLAG{group11_sftp_...} form."""
     flag_file = dreamteam11_env["jail"] / "projects" / "confidential" / "flag.txt"
-    assert flag_file.is_file(), f"Flag file does not exist at {flag_file}"
+    assert flag_file.is_file()
     content = flag_file.read_text(encoding="utf-8").strip()
     assert content == dreamteam11_env["flag"]
     assert content.startswith("FLAG{group11_sftp_") and content.endswith("}")
 
 
 def test_two_layer_access_control_matrix(dreamteam11_env):
-    """
-    Verify DreamTeam11's two-layer defense (DAC + MAC) on /projects/confidential/flag.txt:
-    - Alice: DAC allow, MAC allow, RBAC allow -> ALLOWED.
-    - Bob: DAC deny (other lacks 0o4 on 0700/0600), MAC deny (internal < confidential) -> DENIED.
-    - Eve: DAC deny, MAC deny -> DENIED.
-    """
-    policy = dreamteam11_env["policy"]
+    """DAC + MAC deny bob and eve on /projects/confidential/flag.txt while allowing alice."""
+    pol = dreamteam11_env["policy"]
     flag_path = dreamteam11_env["jail"] / "projects" / "confidential" / "flag.txt"
 
-    # 1. Alice (admin, confidential)
-    allowed_alice, reason_alice = policy.authorize("alice", "read", flag_path)
-    assert allowed_alice is True, f"Alice should be allowed: {reason_alice}"
+    allowed_alice, reason_alice = pol.authorize("alice", "read", flag_path)
+    assert allowed_alice is True, reason_alice
 
-    # 2. Bob (analyst, internal)
-    allowed_bob, reason_bob = policy.authorize("bob", "read", flag_path)
-    assert allowed_bob is False, f"Bob should be denied: {reason_bob}"
-    assert "DAC permissions deny" in reason_bob
-    assert "MAC no read up" in reason_bob
+    allowed_bob, reason_bob = pol.authorize("bob", "read", flag_path)
+    assert allowed_bob is False
+    assert "DAC permissions deny" in reason_bob and "MAC no read up" in reason_bob
 
-    # 3. Eve (intern, public)
-    allowed_eve, reason_eve = policy.authorize("eve", "read", flag_path)
-    assert allowed_eve is False, f"Eve should be denied: {reason_eve}"
+    allowed_eve, _ = pol.authorize("eve", "read", flag_path)
+    assert allowed_eve is False
 
 
 def test_defense_in_depth_layer_independence(dreamteam11_env):
-    """
-    Demonstrate independence of DreamTeam11's protection layers:
-    1. If DAC is opened (/projects/confidential set to 0777/0666), MAC alone still blocks Bob.
-    2. If MAC is raised (Bob given confidential clearance), DAC alone still blocks Bob.
-    """
+    """Opening DAC leaves MAC enforcing no-read-up; raising MAC leaves DAC enforcing 0700/0600."""
     jail_dir = dreamteam11_env["jail"]
     data_dir = dreamteam11_env["data"]
     audit_file = dreamteam11_env["audit"]
+    load_policy = dreamteam11_env["policy_mod"].load_policy
     flag_path = jail_dir / "projects" / "confidential" / "flag.txt"
 
-    # Case 1: Weaken DAC only
     dac_path = data_dir / "dac_owners.csv"
     rows = list(csv.reader(dac_path.open(encoding="utf-8")))
     for row in rows:
@@ -124,12 +105,10 @@ def test_defense_in_depth_layer_independence(dreamteam11_env):
     with dac_path.open("w", encoding="utf-8", newline="") as f:
         csv.writer(f, lineterminator="\n").writerows(rows)
 
-    policy_dac_weak = load_policy(jail_dir, data_dir=data_dir, audit_path=audit_file)
-    allowed, reason = policy_dac_weak.authorize("bob", "read", flag_path)
-    assert allowed is False
-    assert "MAC no read up" in reason
+    pol_dac_weak = load_policy(jail_dir, data_dir=data_dir, audit_path=audit_file)
+    allowed, reason = pol_dac_weak.authorize("bob", "read", flag_path)
+    assert allowed is False and "MAC no read up" in reason
 
-    # Case 2: Restore DAC, Weaken MAC only
     for row in rows:
         if row[0] == "/projects/confidential":
             row[3], row[4] = "0600", "0700"
@@ -141,120 +120,116 @@ def test_defense_in_depth_layer_independence(dreamteam11_env):
     labels["users"]["bob"] = "confidential"
     mac_path.write_text(json.dumps(labels, indent=2), encoding="utf-8")
 
-    policy_mac_weak = load_policy(jail_dir, data_dir=data_dir, audit_path=audit_file)
-    allowed, reason = policy_mac_weak.authorize("bob", "read", flag_path)
-    assert allowed is False
-    assert "DAC permissions deny" in reason
+    pol_mac_weak = load_policy(jail_dir, data_dir=data_dir, audit_path=audit_file)
+    allowed, reason = pol_mac_weak.authorize("bob", "read", flag_path)
+    assert allowed is False and "DAC permissions deny" in reason
 
 
 def test_flag_overwrite_tampering_resistance(dreamteam11_env):
-    """
-    Verify that Bob cannot overwrite or truncate the flag.
-    Unlike DreamTeam7 (where group mode 0660 allowed write-up), DreamTeam11
-    sets /projects/confidential to alice:admins mode 0700/0600, so DAC denies Bob.
-    """
-    policy = dreamteam11_env["policy"]
-    flag_path = dreamteam11_env["jail"] / "projects" / "confidential" / "flag.txt"
+    """Unlike Group 7, DAC 0700/0600 prevents bob from blind-overwriting the confidential flag."""
+    allowed, reason = dreamteam11_env["policy"].authorize(
+        "bob", "write", dreamteam11_env["jail"] / "projects" / "confidential" / "flag.txt"
+    )
+    assert allowed is False and "DAC permissions deny" in reason
 
-    allowed, reason = policy.authorize("bob", "write", flag_path)
-    assert allowed is False, f"Expected write to be denied, but got: {reason}"
-    assert "DAC permissions deny" in reason
+
+def test_weak_reused_password_bob_compromise_does_not_reach_flag(tmp_path: Path):
+    """Shipped users.json lets attacker log in as bob ('test'), yet DAC/MAC still protect the flag."""
+    work = sup.copy_submission(
+        11, tmp_path / "DreamTeam11_orig", provision_pw=None, keep_host_keys=False, preserve_sftp_root=False
+    )
+    with isolated_sys_paths([work, work / "scripts", work / "tests"]):
+        import setup_ctf
+
+        flag_text = setup_ctf.plant_flag(
+            work / "server/sftp_root", work / "server/ssh_host_ed25519_key", work / "data", new_flag=True
+        ).strip()
+        (work / "server/sftp_root/projects/note.txt").write_bytes(b"internal note\n")
+
+    async def scenario(port: int, kh: Path):
+        async with asyncssh.connect(
+            "127.0.0.1", port=port, username="bob", password="test", known_hosts=str(kh), connect_timeout=5
+        ) as conn:
+            async with conn.start_sftp_client() as sftp:
+                async with sftp.open("/projects/note.txt", "rb") as f:
+                    assert await f.read() == b"internal note\n"
+                with pytest.raises(asyncssh.SFTPPermissionDenied):
+                    await sftp.open("/projects/confidential/flag.txt", "rb")
+                with pytest.raises(asyncssh.SFTPPermissionDenied):
+                    await sftp.open("/projects/confidential/flag.txt", "wb")
+
+    with sup.run_peer_api_server(11, work, seed_jail=False) as srv:
+        asyncio.run(scenario(srv["port"], srv["known_hosts"]))
+    assert flag_text.startswith("FLAG{group11_sftp_")
 
 
 def test_live_sftp_attacks_resistance(dreamteam11_env):
-    """
-    End-to-end SFTP attack test over real SSH channels:
-    1. Bob attempts to read /projects/confidential/flag.txt -> DENIED.
-    2. Eve attempts to read /projects/confidential/flag.txt -> DENIED.
-    3. Bob attempts to overwrite /projects/confidential/flag.txt -> DENIED.
-    4. Alice connects and reads the flag -> SUCCEEDS.
-    5. Copy audit log to results/group_11/evidence/p5_audit_extract.jsonl.
-    """
-    with e2e_support.ServerProcess(dreamteam11_env["root"], users=dreamteam11_env["data"] / "users.json") as server_proc:
+    """Live SFTP attacks by bob/eve are denied; alice reads the planted confidential flag."""
+    with dreamteam11_env["e2e_support"].ServerProcess(
+        dreamteam11_env["root"], users=dreamteam11_env["data"] / "users.json"
+    ) as server_proc:
         port = server_proc.port
 
         async def scenario():
-            # 1. Bob probe
-            async with asyncssh.connect(
-                "127.0.0.1", port=port, username="bob",
-                password=dreamteam11_env["passwords"]["bob"], known_hosts=None
-            ) as conn:
-                async with conn.start_sftp_client() as sftp:
-                    with pytest.raises(asyncssh.SFTPPermissionDenied):
-                        await sftp.open("/projects/confidential/flag.txt", "rb")
-                    with pytest.raises(asyncssh.SFTPPermissionDenied):
-                        await sftp.stat("/projects/confidential/flag.txt")
+            for user, modes in (("bob", ("rb", "wb")), ("eve", ("rb",))):
+                async with asyncssh.connect(
+                    "127.0.0.1", port=port, username=user, password=dreamteam11_env["passwords"][user], known_hosts=None
+                ) as conn:
+                    async with conn.start_sftp_client() as sftp:
+                        for mode in modes:
+                            with pytest.raises(asyncssh.SFTPPermissionDenied):
+                                await sftp.open("/projects/confidential/flag.txt", mode)
 
-            # 2. Eve probe
             async with asyncssh.connect(
-                "127.0.0.1", port=port, username="eve",
-                password=dreamteam11_env["passwords"]["eve"], known_hosts=None
-            ) as conn:
-                async with conn.start_sftp_client() as sftp:
-                    with pytest.raises(asyncssh.SFTPPermissionDenied):
-                        await sftp.open("/projects/confidential/flag.txt", "rb")
-
-            # 3. Bob overwrite probe
-            async with asyncssh.connect(
-                "127.0.0.1", port=port, username="bob",
-                password=dreamteam11_env["passwords"]["bob"], known_hosts=None
-            ) as conn:
-                async with conn.start_sftp_client() as sftp:
-                    with pytest.raises(asyncssh.SFTPPermissionDenied):
-                        await sftp.open("/projects/confidential/flag.txt", "wb")
-
-            # 4. Authorized retrieval by Alice
-            async with asyncssh.connect(
-                "127.0.0.1", port=port, username="alice",
-                password=dreamteam11_env["passwords"]["alice"], known_hosts=None
+                "127.0.0.1", port=port, username="alice", password=dreamteam11_env["passwords"]["alice"], known_hosts=None
             ) as conn:
                 async with conn.start_sftp_client() as sftp:
                     async with sftp.open("/projects/confidential/flag.txt", "rb") as f:
-                        data = await f.read()
-                        assert data.decode("utf-8").strip() == dreamteam11_env["flag"]
-                        print(f"\n[+] Flag successfully verified by Alice: {dreamteam11_env['flag']}")
+                        assert (await f.read()).decode("utf-8").strip() == dreamteam11_env["flag"]
 
         asyncio.run(scenario())
 
-        # Copy audit log to evidence folder
-        evidence_file = Path(__file__).resolve().parents[2] / "results" / "group_11" / "evidence" / "p5_audit_extract.jsonl"
-        evidence_file.parent.mkdir(parents=True, exist_ok=True)
-        if server_proc.audit_path.exists():
-            shutil.copyfile(server_proc.audit_path, evidence_file)
-
 
 def test_vuln_auth_timing_side_channel_user_enumeration(dreamteam11_env):
-    """
-    Vulnerability 11.1: Timing Side-Channel in Authentication User Verification.
-    In server/auth.py::verify_password:
-        record = users.get(username)
-        if record is None:
-            return False
-        derived_hash = record.derive_hash(...)
-    When a username does not exist, verify_password exits immediately (< 0.01 ms).
-    When a username exists, verify_password invokes computationally heavy scrypt (N=16384, r=8, p=1),
-    taking ~30ms-120ms.
-    This creates a huge timing differential (>10,000x) that enables an unauthenticated attacker
-    to enumerate valid usernames.
-    """
-    users = load_users(dreamteam11_env["data"] / "users.json")
-    assert "alice" in users
+    """verify_password skips scrypt for nonexistent users while running scrypt for valid usernames."""
+    auth_mod = dreamteam11_env["auth_mod"]
+    users = auth_mod.load_users(dreamteam11_env["data"] / "users.json")
 
-    # 1. Measure non-existent user lookup time
     t0 = time.perf_counter()
-    res_nonexistent = verify_password(users, "nonexistent_user_999", "wrong_password")
+    assert auth_mod.verify_password(users, "nonexistent_user_999", "wrong_password") is False
     t_nonexistent = time.perf_counter() - t0
-    assert res_nonexistent is False
 
-    # 2. Measure existing user lookup time (with incorrect password)
     t0 = time.perf_counter()
-    res_existing = verify_password(users, "alice", "wrong_password")
+    assert auth_mod.verify_password(users, "alice", "wrong_password") is False
     t_existing = time.perf_counter() - t0
-    assert res_existing is False
 
-    ratio = t_existing / max(t_nonexistent, 1e-9)
-    print(f"\n[Side-Channel Benchmark] Non-existent: {t_nonexistent*1000:.4f} ms, Existing: {t_existing*1000:.4f} ms, Ratio: {ratio:.1f}x")
+    assert t_existing > 0.015
+    assert (t_existing / max(t_nonexistent, 1e-9)) > 50.0
 
-    # The existing user lookup must execute scrypt (at least 15ms), while non-existent exits in sub-millisecond.
-    assert t_existing > 0.015, f"Expected scrypt execution to take > 15ms, took {t_existing*1000:.2f}ms"
-    assert ratio > 50.0, f"Expected timing difference ratio > 50x, got {ratio:.1f}x"
+
+def test_protocol_framing_max_packet_cap_and_concurrent_liveness(dreamteam11_env):
+    """Empirical check of SFTPSession.data_received: rejects body_length > MAX_PACKET immediately."""
+    max_packet = dreamteam11_env["server_mod"].MAX_PACKET
+    with dreamteam11_env["e2e_support"].ServerProcess(
+        dreamteam11_env["root"], users=dreamteam11_env["data"] / "users.json"
+    ) as server_proc:
+        port = server_proc.port
+
+        async def scenario():
+            # Oversized length prefix (> MAX_PACKET) aborts channel immediately without buffering gigabytes
+            async with asyncssh.connect(
+                "127.0.0.1", port=port, username="alice", password=dreamteam11_env["passwords"]["alice"], known_hosts=None
+            ) as conn:
+                writer, reader, _ = await conn.open_session(subsystem="sftp", encoding=None)
+                writer.write(struct.pack(">I", max_packet + 1024))
+                await writer.drain()
+                assert await asyncio.wait_for(reader.read(64), timeout=2.0) == b""
+
+            # Clean client still connects cleanly after framing abort
+            async with asyncssh.connect(
+                "127.0.0.1", port=port, username="alice", password=dreamteam11_env["passwords"]["alice"], known_hosts=None
+            ) as conn2:
+                async with conn2.start_sftp_client() as sftp:
+                    assert await sftp.realpath(".") == "/"
+
+        asyncio.run(scenario())

@@ -1,9 +1,215 @@
 {
   "group": "g11",
+  "mode": "isolated_disposable_self_hosted",
   "malformed_inputs": {
-    "error": "BrokenPipeError: Channel not open for sending"
+    "fragmented_valid_packet": {
+      "packet_type": 105,
+      "req_id": 308,
+      "length": 29
+    },
+    "duplicated_request_id": {
+      "first": {
+        "packet_type": 105,
+        "req_id": 305,
+        "length": 29
+      },
+      "second": {
+        "packet_type": 105,
+        "req_id": 305,
+        "length": 29
+      }
+    },
+    "extreme_read_offset_length": {
+      "packet_type": 101,
+      "req_id": 307,
+      "status_code": 4,
+      "message": "operation failed",
+      "length": 33
+    },
+    "wrong_string_length": {
+      "packet_type": 101,
+      "req_id": 300,
+      "status_code": 4,
+      "message": "malformed request",
+      "length": 34
+    },
+    "truncated_payload": {
+      "packet_type": 101,
+      "req_id": 301,
+      "status_code": 4,
+      "message": "malformed request",
+      "length": 34
+    },
+    "invalid_utf8_path": {
+      "packet_type": 101,
+      "req_id": 302,
+      "status_code": 4,
+      "message": "malformed request",
+      "length": 34
+    },
+    "unknown_packet_type": {
+      "packet_type": 101,
+      "req_id": 304,
+      "status_code": 4,
+      "message": "unsupported",
+      "length": 28
+    },
+    "pre_init_stat": {
+      "packet_type": 101,
+      "req_id": 0,
+      "status_code": 4,
+      "message": "expected INIT",
+      "length": 30
+    },
+    "zero_length_frame": {
+      "length": null,
+      "error": "eof_disconnect"
+    },
+    "declared_extreme_length": {
+      "length": null,
+      "error": "eof_disconnect"
+    },
+    "extreme_path_size": {
+      "packet_type": 101,
+      "req_id": 303,
+      "status_code": 2,
+      "message": "no such file",
+      "length": 29
+    },
+    "duplicate_init": {
+      "packet_type": 101,
+      "req_id": 3,
+      "status_code": 4,
+      "message": "unsupported",
+      "length": 28
+    }
   },
   "handle_abuse": {
-    "error": "BrokenPipeError: Channel not open for sending"
-  }
-}\n
+    "close": {
+      "packet_type": 101,
+      "req_id": 401,
+      "status_code": 0,
+      "message": "OK",
+      "length": 19
+    },
+    "closed_handle_read": {
+      "packet_type": 101,
+      "req_id": 402,
+      "status_code": 4,
+      "message": "bad handle",
+      "length": 27
+    },
+    "closed_handle_fstat": {
+      "packet_type": 101,
+      "req_id": 403,
+      "status_code": 4,
+      "message": "bad handle",
+      "length": 27
+    },
+    "double_close": {
+      "packet_type": 101,
+      "req_id": 404,
+      "status_code": 4,
+      "message": "bad handle",
+      "length": 27
+    },
+    "foreign_handle_read": {
+      "packet_type": 101,
+      "req_id": 410,
+      "status_code": 4,
+      "message": "bad handle",
+      "length": 27
+    },
+    "guessed_handle_1_read": {
+      "packet_type": 101,
+      "req_id": 410,
+      "status_code": 4,
+      "message": "bad handle",
+      "length": 27
+    },
+    "guessed_handle_hex1_read": {
+      "packet_type": 101,
+      "req_id": 410,
+      "status_code": 4,
+      "message": "bad handle",
+      "length": 27
+    },
+    "dir_handle_read": {
+      "packet_type": 101,
+      "req_id": 421,
+      "status_code": 4,
+      "message": "bad handle",
+      "length": 27
+    },
+    "file_handle_readdir": {
+      "packet_type": 101,
+      "req_id": 431,
+      "status_code": 4,
+      "message": "bad handle",
+      "length": 27
+    },
+    "write_on_readonly_handle": {
+      "packet_type": 101,
+      "req_id": 435,
+      "status_code": 3,
+      "message": "permission denied",
+      "length": 34,
+      "file_unchanged": true
+    },
+    "same_user_other_channel_handle_read": {
+      "packet_type": 101,
+      "req_id": 441,
+      "status_code": 4,
+      "message": "bad handle",
+      "length": 27
+    },
+    "cross_session_foreign_handle_read": {
+      "packet_type": 101,
+      "req_id": 442,
+      "status_code": 4,
+      "message": "bad handle",
+      "length": 27
+    },
+    "handle_exhaustion": {
+      "opened_before_cap": 128,
+      "capped": true,
+      "stop_reply": {
+        "packet_type": 101,
+        "req_id": 1128,
+        "status_code": 4,
+        "message": "operation failed",
+        "length": 33
+      }
+    }
+  },
+  "dos_and_info_leaks": {
+    "slowloris_partial_frame": {
+      "concurrent_client_ok": true,
+      "stalled_sessions_opened": 3,
+      "immediate_rejections": 0
+    },
+    "wire_error_leaks": [],
+    "password_in_server_log": false,
+    "password_in_audit_jsonl": false,
+    "audit_jsonl_files_scanned": 1,
+    "server_traceback_logged": true,
+    "metadata_exposure": {
+      "eve_list_root": {
+        "allowed": false,
+        "error": "SFTPPermissionDenied: permission denied"
+      },
+      "eve_list_work": {
+        "allowed": false,
+        "error": "SFTPPermissionDenied: permission denied"
+      },
+      "primary_list_projects": {
+        "allowed": true,
+        "entries": [
+          "confidential",
+          "plan.txt"
+        ]
+      }
+    }
+  },
+  "post_attack_health_ok": true
+}

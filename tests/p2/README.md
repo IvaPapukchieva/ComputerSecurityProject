@@ -80,7 +80,7 @@ python -m pytest tests/p2 --p2-group=5 -k parent_swap -v
 
 ## Reports
 
-See `results/group_N/p2.md` for the findings and `evidence/p2_*` for the evidence.
-`results/assemble_report.py` combines available contributions into one draft and
-lists missing contributors. It preserves historical Person 3/5 contributions as
-such; their claims need team reconciliation before final submission.
+See `results/group_N/p2.md` for the per-group Part A.2/P2 reports and
+`results/group_N/evidence/p2_*` (plus `results/p2-results.xml`) for raw evidence.
+`results/assemble_report.py` compiles all five peer sections (Part A + Part B) into
+the unified deliverable `results/Phase2_Report_Group06.md` and `results/Phase2_Report_Group06.pdf`.
